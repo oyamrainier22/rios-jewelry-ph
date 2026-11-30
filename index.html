@@ -1,0 +1,2815 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RIO'S JEWELRY PH — Sterling Silver Rings by Rio</title>
+    <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['"Cormorant Garamond"', "Georgia", "serif"],
+              sans: [
+                '"Plus Jakarta Sans"',
+                "-apple-system",
+                "BlinkMacSystemFont",
+                "sans-serif",
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      :root {
+        --bg-canvas: #e3e1dc;
+        --bg-surface: rgba(252, 252, 250, 0.94);
+        --bg-subsurface: #f2f1ed;
+        --text-primary: #141416;
+        --text-secondary: #4d4d4d;
+        --text-muted: #858585;
+        --accent-gold: #9b7a45;
+        --accent-gold-soft: rgba(155, 122, 69, 0.14);
+        --border-hairline: rgba(55, 55, 55, 0.11);
+        --shadow-card:
+          0 18px 44px -10px rgba(38, 28, 14, 0.16),
+          0 4px 12px rgba(38, 28, 14, 0.06),
+          inset 0 1px 0 rgba(255, 255, 255, 0.98);
+        --shadow-card-hover:
+          0 28px 56px -12px rgba(38, 28, 14, 0.24),
+          0 8px 20px -4px rgba(166, 130, 66, 0.18);
+        --shadow-modal: 0 32px 80px -12px rgba(24, 19, 11, 0.36);
+        --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-snap-type: y proximity;
+      }
+
+      @media (min-width: 1024px) {
+        html {
+          scroll-snap-type: y mandatory;
+        }
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--bg-canvas);
+        background-image:
+          radial-gradient(
+            ellipse 78% 58% at 12% 7%,
+            rgba(255, 255, 255, 0.98) 0%,
+            rgba(247, 247, 244, 0.62) 38%,
+            transparent 68%
+          ),
+          radial-gradient(
+            ellipse 68% 55% at 92% 14%,
+            rgba(205, 201, 191, 0.72) 0%,
+            transparent 62%
+          ),
+          radial-gradient(
+            ellipse 95% 65% at 48% 100%,
+            rgba(180, 180, 175, 0.5) 0%,
+            transparent 68%
+          ),
+          linear-gradient(145deg, #f1f0ec 0%, #dfded9 52%, #d0d0cb 100%);
+        background-attachment: fixed;
+        color: var(--text-primary);
+        font-family:
+          "Plus Jakarta Sans",
+          -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      /* Luxury Atelier Ambient Backdrop Layer */
+      .atelier-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        overflow: hidden;
+      }
+
+      .atelier-weave {
+        position: absolute;
+        inset: 0;
+        background-image:
+          repeating-linear-gradient(
+            135deg,
+            rgba(255, 255, 255, 0.09) 0px,
+            rgba(255, 255, 255, 0.09) 1px,
+            transparent 1px,
+            transparent 18px
+          ),
+          radial-gradient(rgba(105, 105, 105, 0.07) 0.7px, transparent 0.8px),
+          radial-gradient(
+            circle at 50% 50%,
+            transparent 52%,
+            rgba(44, 44, 44, 0.08) 100%
+          );
+        background-size:
+          20px 20px,
+          28px 28px,
+          100% 100%;
+      }
+
+      @keyframes orbFloatSlow {
+        0%,
+        100% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        50% {
+          transform: translate3d(32px, -24px, 0) scale(1.07);
+        }
+      }
+
+      @keyframes atelierRingSpin {
+        from {
+          transform: translate(-50%, -50%) rotate(0deg);
+        }
+        to {
+          transform: translate(-50%, -50%) rotate(360deg);
+        }
+      }
+
+      .atelier-orb-gold {
+        position: absolute;
+        top: -10%;
+        left: 6%;
+        width: 48vw;
+        height: 48vw;
+        max-width: 680px;
+        max-height: 680px;
+        border-radius: 9999px;
+        background: radial-gradient(
+          circle,
+          rgba(205, 190, 157, 0.24) 0%,
+          rgba(205, 190, 157, 0) 68%
+        );
+        filter: blur(44px);
+        animation: orbFloatSlow 14s ease-in-out infinite;
+      }
+
+      .atelier-orb-pearl {
+        position: absolute;
+        bottom: -12%;
+        right: 4%;
+        width: 52vw;
+        height: 52vw;
+        max-width: 720px;
+        max-height: 720px;
+        border-radius: 9999px;
+        background: radial-gradient(
+          circle,
+          rgba(255, 255, 253, 0.78) 0%,
+          rgba(255, 255, 253, 0) 70%
+        );
+        filter: blur(48px);
+        animation: orbFloatSlow 18s ease-in-out infinite reverse;
+      }
+
+      .atelier-filigree {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: min(115vw, 1180px);
+        height: min(115vw, 1180px);
+        opacity: 0.55;
+        animation: atelierRingSpin 95s linear infinite;
+      }
+
+      /* Top Scroll Progress Indicator */
+      #scroll-progress {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 2.5px;
+        width: 0%;
+        z-index: 60;
+        background: linear-gradient(90deg, #1d1d1f, #a68242, #d4af6a);
+        transition: width 100ms linear;
+      }
+
+      /* Apple-Inspired 52px Frosted-Glass Navigation */
+      .apple-nav {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        height: 52px;
+        background-color: rgba(252, 250, 247, 0.86);
+        backdrop-filter: saturate(190%) blur(24px);
+        -webkit-backdrop-filter: saturate(190%) blur(24px);
+        border-bottom: 1px solid var(--border-hairline);
+        transition: box-shadow 250ms ease;
+      }
+
+      .apple-nav.is-scrolled {
+        background-color: rgba(252, 250, 247, 0.86);
+        box-shadow: 0 6px 24px rgba(42, 33, 18, 0.06);
+      }
+
+      /* iOS-Style Floating Liquid Glass Mobile Bottom Dock */
+      .ios-mobile-dock {
+        position: fixed;
+        bottom: max(14px, env(safe-area-inset-bottom));
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 45;
+        width: min(94vw, 410px);
+        padding: 5px;
+        border-radius: 9999px;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.86) 0%,
+          rgba(248, 245, 239, 0.78) 100%
+        );
+        backdrop-filter: saturate(210%) blur(28px);
+        -webkit-backdrop-filter: saturate(210%) blur(28px);
+        border: 1px solid rgba(255, 255, 255, 0.92);
+        box-shadow:
+          0 14px 36px -6px rgba(28, 22, 14, 0.22),
+          0 4px 12px rgba(28, 22, 14, 0.08),
+          inset 0 1px 0 rgba(255, 255, 255, 1);
+      }
+
+      .ios-dock-item {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        height: 46px;
+        border-radius: 9999px;
+        border: none;
+        background: transparent;
+        color: #5c5850;
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 0.01em;
+        text-decoration: none;
+        cursor: pointer;
+        transition:
+          background-color 240ms var(--ease-out-expo),
+          color 200ms ease,
+          transform 180ms var(--ease-out-expo),
+          box-shadow 240ms ease;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      .ios-dock-item:active {
+        transform: scale(0.92);
+      }
+
+      .ios-dock-item.is-active {
+        color: #141416;
+        background: rgba(255, 255, 255, 0.96);
+        box-shadow:
+          0 3px 10px rgba(28, 22, 14, 0.1),
+          inset 0 1px 0 rgba(255, 255, 255, 1);
+      }
+
+      .ios-dock-item.is-active svg {
+        color: #a68242;
+      }
+
+      .nav-item-btn {
+        display: inline-flex;
+        align-items: center;
+        height: 30px;
+        padding: 0 14px;
+        border-radius: 9999px;
+        font-size: 12px;
+        font-weight: 500;
+        color: var(--text-secondary);
+        text-decoration: none;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        transition:
+          background-color 220ms var(--ease-out-expo),
+          color 220ms ease,
+          transform 180ms ease;
+      }
+
+      .nav-item-btn:hover {
+        color: var(--text-primary);
+        background-color: rgba(0, 0, 0, 0.045);
+      }
+
+      .nav-item-btn:active {
+        transform: scale(0.96);
+      }
+
+      .nav-item-btn.is-active {
+        color: var(--text-primary);
+        background-color: #ffffff;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+      }
+
+      /* Unified Layout Container & Vertical Rhythm */
+      .site-container {
+        max-width: 1280px;
+        width: 100%;
+        margin: 0 auto;
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      @media (min-width: 640px) {
+        .site-container {
+          padding-left: 24px;
+          padding-right: 24px;
+        }
+      }
+
+      .site-section {
+        min-height: calc(100vh - 52px);
+        scroll-margin-top: 52px;
+        scroll-snap-align: start;
+        scroll-snap-stop: always;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding-top: 24px;
+        padding-bottom: 24px;
+      }
+
+      @media (min-width: 1024px) {
+        .site-section {
+          padding-top: 20px;
+          padding-bottom: 20px;
+        }
+      }
+
+      /* Asymmetric 2-Column Bento Hero Grid */
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        align-items: stretch;
+      }
+
+      @media (min-width: 1024px) {
+        .hero-grid {
+          grid-template-columns: 5fr 7fr;
+          min-height: min(640px, calc(100vh - 104px));
+        }
+      }
+
+      /* Modern Bento Surface & Sub-Surface Tokens */
+      .surface-card {
+        background-color: var(--bg-surface);
+        backdrop-filter: blur(12px);
+        border-radius: 24px;
+        border: 1px solid var(--border-hairline);
+        box-shadow: var(--shadow-card);
+        transition:
+          transform 380ms var(--ease-out-expo),
+          box-shadow 380ms var(--ease-out-expo),
+          border-color 280ms ease;
+      }
+
+      .product-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-card-hover);
+        border-color: rgba(166, 130, 66, 0.25);
+      }
+
+      .sub-surface {
+        background-color: var(--bg-subsurface);
+        border-radius: 16px;
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        transition:
+          background-color 240ms ease,
+          border-color 240ms ease,
+          transform 240ms var(--ease-out-expo);
+      }
+
+      .sub-surface-interactive:hover {
+        background-color: #ffffff;
+        border-color: rgba(166, 130, 66, 0.25);
+        transform: translateY(-2px);
+      }
+
+      /* Specular Sheen Sweep on Product Image Hover */
+      .media-frame-4x3 {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        background-color: #efece6;
+        overflow: hidden;
+      }
+
+      @media (min-width: 1024px) {
+        #catalog .media-frame-4x3 {
+          aspect-ratio: 16 / 8.5;
+        }
+      }
+
+      .media-frame-4x3::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          115deg,
+          transparent 30%,
+          rgba(255, 255, 255, 0.32) 50%,
+          transparent 70%
+        );
+        transform: translateX(-120%);
+        transition: transform 750ms var(--ease-out-expo);
+        pointer-events: none;
+      }
+
+      .product-card:hover .media-frame-4x3::after {
+        transform: translateX(120%);
+      }
+
+      /* Hero Automatic Crossfade + Ken Burns Carousel */
+      .hero-slide {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 900ms var(--ease-out-expo);
+      }
+
+      .hero-slide.is-active {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .hero-slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transform: scale(1);
+        transition: transform 5500ms ease-out;
+      }
+
+      .hero-slide.is-active img {
+        transform: scale(1.07);
+      }
+
+      /* Animated Carousel Progress Bar */
+      @keyframes slideProgress {
+        from {
+          transform: scaleX(0);
+        }
+        to {
+          transform: scaleX(1);
+        }
+      }
+
+      .carousel-progress-fill {
+        transform-origin: left center;
+        animation: slideProgress 4500ms linear forwards;
+      }
+
+      .carousel-progress-fill.is-paused {
+        animation-play-state: paused;
+      }
+
+      /* Smooth Text Sync Animation */
+      @keyframes textFadeSlide {
+        0% {
+          opacity: 0;
+          transform: translateY(8px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .animate-text-sync {
+        animation: textFadeSlide 480ms var(--ease-out-expo) forwards;
+      }
+
+      /* Hero Load Entrance Choreography */
+      @keyframes heroEntrance {
+        from {
+          opacity: 0;
+          transform: translateY(18px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .hero-stagger-1 {
+        opacity: 0;
+        animation: heroEntrance 750ms var(--ease-out-expo) 60ms forwards;
+      }
+
+      .hero-stagger-2 {
+        opacity: 0;
+        animation: heroEntrance 750ms var(--ease-out-expo) 160ms forwards;
+      }
+
+      .hero-stagger-3 {
+        opacity: 0;
+        animation: heroEntrance 750ms var(--ease-out-expo) 260ms forwards;
+      }
+
+      .hero-stagger-4 {
+        opacity: 0;
+        animation: heroEntrance 850ms var(--ease-out-expo) 200ms forwards;
+      }
+
+      /* Scroll-Triggered Reveal */
+      .reveal-up {
+        opacity: 0;
+        transform: translateY(24px);
+        transition:
+          opacity 700ms var(--ease-out-expo),
+          transform 700ms var(--ease-out-expo);
+      }
+
+      .reveal-up.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Staggered Card Entrance */
+      @keyframes cardPopIn {
+        from {
+          opacity: 0;
+          transform: translateY(16px) scale(0.985);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+
+      .catalog-card-anim {
+        opacity: 0;
+        animation: cardPopIn 560ms var(--ease-out-expo) forwards;
+      }
+
+      /* Discount Badge Subtle Pulse */
+      @keyframes badgeGlow {
+        0%,
+        100% {
+          box-shadow: 0 4px 14px rgba(166, 130, 66, 0.25);
+        }
+        50% {
+          box-shadow: 0 4px 20px rgba(166, 130, 66, 0.48);
+        }
+      }
+
+      .discount-pill-glow {
+        animation: badgeGlow 2.8s ease-in-out infinite;
+      }
+
+      /* Tactile Pill Buttons */
+      .btn-tactile {
+        transition:
+          transform 180ms var(--ease-out-expo),
+          background-color 220ms ease,
+          box-shadow 220ms ease;
+      }
+
+      .btn-tactile:hover {
+        transform: translateY(-1px);
+      }
+
+      .btn-tactile:active {
+        transform: scale(0.96);
+      }
+
+      /* Range Slider Styling */
+      input[type="range"].gold-slider {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 100%;
+        height: 5px;
+        background: linear-gradient(90deg, #1d1d1f 0%, #a68242 100%);
+        border-radius: 9999px;
+        outline: none;
+      }
+
+      input[type="range"].gold-slider::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background: #1d1d1f;
+        border: 2.5px solid #ffffff;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+        cursor: pointer;
+        transition: transform 180ms var(--ease-out-expo);
+      }
+
+      input[type="range"].gold-slider::-webkit-slider-thumb:hover {
+        transform: scale(1.15);
+      }
+
+      /* Modal Spring Reveal */
+      @keyframes modalBackdropFade {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      @keyframes modalReveal {
+        from {
+          opacity: 0;
+          transform: translateY(18px) scale(0.965);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+
+      .modal-backdrop-anim {
+        animation: modalBackdropFade 220ms ease forwards;
+      }
+
+      .modal-panel-reveal {
+        animation: modalReveal 320ms var(--ease-out-expo) forwards;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+        .reveal-up,
+        .hero-stagger-1,
+        .hero-stagger-2,
+        .hero-stagger-3,
+        .hero-stagger-4,
+        .catalog-card-anim {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Top Scroll Progress Line -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Ambient Warm Champagne & Silk Weave Atelier Background -->
+    <div class="atelier-backdrop" aria-hidden="true">
+      <div class="atelier-orb-gold"></div>
+      <div class="atelier-orb-pearl"></div>
+      <svg class="atelier-filigree" viewBox="0 0 800 800" fill="none">
+        <circle
+          cx="400"
+          cy="400"
+          r="365"
+          stroke="rgba(166, 130, 66, 0.22)"
+          stroke-width="1"
+          stroke-dasharray="6 10"
+        />
+        <circle
+          cx="400"
+          cy="400"
+          r="290"
+          stroke="rgba(255, 255, 255, 0.45)"
+          stroke-width="1"
+        />
+        <circle
+          cx="400"
+          cy="400"
+          r="215"
+          stroke="rgba(166, 130, 66, 0.16)"
+          stroke-width="0.8"
+        />
+        <line
+          x1="400"
+          y1="20"
+          x2="400"
+          y2="780"
+          stroke="rgba(166, 130, 66, 0.12)"
+          stroke-width="0.8"
+        />
+        <line
+          x1="20"
+          y1="400"
+          x2="780"
+          y2="400"
+          stroke="rgba(166, 130, 66, 0.12)"
+          stroke-width="0.8"
+        />
+      </svg>
+      <div class="atelier-weave"></div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- 1. 52PX APPLE-STYLE FROSTED-GLASS TOP NAVIGATION BAR                  -->
+    <!-- ===================================================================== -->
+    <header id="top-nav" class="apple-nav">
+      <div
+        class="site-container h-full flex items-center justify-between gap-4"
+      >
+        <a
+          href="#overview"
+          onclick="setActiveNavSection('overview')"
+          class="font-display text-[20px] font-semibold tracking-[0.22em] text-[#1D1D1F] no-underline shrink-0 flex items-center gap-2"
+        >
+          <span>RIO'S JEWELRY</span>
+          <span
+            class="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-[#A68242]"
+          ></span>
+        </a>
+
+        <nav
+          aria-label="Primary Archive Navigation"
+          class="hidden md:flex items-center gap-1 bg-black/[0.03] p-1 rounded-full border border-black/[0.04]"
+        >
+          <a
+            href="#overview"
+            data-nav="overview"
+            onclick="setActiveNavSection('overview')"
+            class="nav-item-btn is-active"
+            >Overview</a
+          >
+          <a
+            href="#buy"
+            data-nav="buy"
+            onclick="setActiveNavSection('buy')"
+            class="nav-item-btn"
+            >How to Buy</a
+          >
+          <button
+            type="button"
+            data-nav-cat="Rings"
+            onclick="selectCategoryAndScroll('Rings')"
+            class="nav-item-btn"
+          >
+            Rings
+          </button>
+          <a
+            href="#ring-sizing"
+            data-nav="ring-sizing"
+            onclick="setActiveNavSection('ring-sizing')"
+            class="nav-item-btn"
+            >Ring Sizing</a
+          >
+          <a
+            href="#seller"
+            data-nav="seller"
+            onclick="setActiveNavSection('seller')"
+            class="nav-item-btn"
+            >Rio</a
+          >
+        </nav>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            id="nav-viewing-cta"
+            class="btn-tactile h-8 px-4 rounded-full bg-[#1D1D1F] text-white text-[12px] font-medium hover:bg-[#323236] shadow-sm cursor-pointer"
+          >
+            Message Rio
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- iOS-Style Floating Liquid Glass Bottom Nav (Mobile Only) -->
+    <nav
+      id="ios-mobile-dock"
+      aria-label="Mobile Glass Navigation"
+      class="ios-mobile-dock md:hidden flex items-center justify-between gap-1"
+    >
+      <a
+        href="#overview"
+        data-nav="overview"
+        onclick="setActiveNavSection('overview')"
+        class="ios-dock-item is-active"
+      >
+        <svg
+          class="w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M2.25 12l8.954-8.955a1.126 1.126 0 011.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75"
+          />
+        </svg>
+        <span>Overview</span>
+      </a>
+      <a
+        href="#buy"
+        data-nav="buy"
+        onclick="setActiveNavSection('buy')"
+        class="ios-dock-item"
+      >
+        <svg
+          class="w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007z"
+          />
+        </svg>
+        <span>Buy</span>
+      </a>
+      <button
+        type="button"
+        data-nav-cat="Rings"
+        onclick="selectCategoryAndScroll('Rings')"
+        class="ios-dock-item"
+      >
+        <svg
+          class="w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          viewBox="0 0 24 24"
+        >
+          <circle cx="12" cy="14" r="6" />
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M9.5 6.5L12 4l2.5 2.5L12 8.5 9.5 6.5z"
+          />
+        </svg>
+        <span>Rings</span>
+      </button>
+      <a
+        href="#ring-sizing"
+        data-nav="ring-sizing"
+        onclick="setActiveNavSection('ring-sizing')"
+        class="ios-dock-item"
+      >
+        <svg
+          class="w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M3.75 9h16.5m-16.5 6h16.5M7.5 9v3m4.5-3v4.5m4.5-4.5v3"
+          />
+        </svg>
+        <span>Sizing</span>
+      </a>
+      <a
+        href="#seller"
+        data-nav="seller"
+        onclick="setActiveNavSection('seller')"
+        class="ios-dock-item"
+      >
+        <svg
+          class="w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"
+          />
+        </svg>
+        <span>Rio</span>
+      </a>
+    </nav>
+
+    <main>
+      <!-- =================================================================== -->
+      <!-- 2. BENTO HERO WITH AUTOMATIC 4-SLIDE CAROUSEL (4.5S CADENCE)        -->
+      <!-- =================================================================== -->
+      <section id="overview" class="site-section">
+        <div class="site-container">
+          <div class="hero-grid">
+            <!-- Left Bento Card -->
+            <div
+              class="surface-card p-6 sm:p-9 flex flex-col justify-between gap-6 relative overflow-hidden"
+            >
+              <!-- Subtle Corner Ambient Highlight -->
+              <div
+                aria-hidden="true"
+                class="pointer-events-none absolute -top-20 -right-20 w-52 h-52 rounded-full bg-[#A68242]/[0.07] blur-2xl"
+              ></div>
+
+              <div
+                class="flex items-center justify-between gap-2 hero-stagger-1"
+              >
+                <span
+                  id="hero-eyebrow"
+                  class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#A68242]/10 text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[#8C6C34]"
+                >
+                  RIO'S JEWELRY • SIGNATURE COLLECTION
+                </span>
+                <span
+                  id="hero-index"
+                  class="text-[12px] font-semibold text-[#86868B] tabular-nums px-2.5 py-1 rounded-full bg-[#FAFAFC] border border-black/[0.06]"
+                >
+                  01 / 04
+                </span>
+              </div>
+
+              <div id="hero-copy-block" class="space-y-4 hero-stagger-2">
+                <h1
+                  id="hero-title"
+                  class="font-display text-[42px] sm:text-[50px] font-normal leading-[1.04] tracking-[-0.02em] text-[#1D1D1F] m-0"
+                >
+                  Rio's Silver
+                  <span class="italic text-[#A68242]">Ring Collection</span>
+                </h1>
+                <p
+                  id="hero-subtitle"
+                  class="text-[14px] text-[#515154] leading-[1.65] m-0 max-w-md"
+                >
+                  Sterling silver rings curated by Rio, with direct ordering and
+                  personal hand-off across Calamba and Metro Manila.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-2.5 pt-2">
+                  <a
+                    href="#catalog"
+                    class="btn-tactile h-10 px-6 rounded-full bg-[#1D1D1F] text-white text-[12.5px] font-medium inline-flex items-center justify-center gap-2 no-underline hover:bg-[#323236] shadow-sm"
+                  >
+                    <span>View Collections</span>
+                    <span aria-hidden="true">&#8595;</span>
+                  </a>
+                  <button
+                    type="button"
+                    id="hero-dossier-btn"
+                    class="btn-tactile h-10 px-5 rounded-full bg-[#FAFAFC] text-[#1D1D1F] border border-black/10 text-[12.5px] font-medium inline-flex items-center justify-center hover:bg-white cursor-pointer"
+                  >
+                    Specifications
+                  </button>
+                </div>
+              </div>
+
+              <!-- Synchronized 3-Column Spec Strip -->
+              <div
+                class="grid grid-cols-3 gap-2.5 pt-4 border-t border-black/[0.07] hero-stagger-3"
+              >
+                <div class="sub-surface sub-surface-interactive p-3">
+                  <span
+                    class="block text-[10px] font-semibold uppercase tracking-[0.08em] text-[#86868B]"
+                    >Alloy</span
+                  >
+                  <span
+                    id="hero-spec-alloy"
+                    class="block text-[11.5px] sm:text-[12px] font-semibold text-[#1D1D1F] mt-1 truncate"
+                    >Sterling Silver 925</span
+                  >
+                </div>
+                <div class="sub-surface sub-surface-interactive p-3">
+                  <span
+                    class="block text-[10px] font-semibold uppercase tracking-[0.08em] text-[#86868B]"
+                    >Gemstone</span
+                  >
+                  <span
+                    id="hero-spec-stone"
+                    class="block text-[11.5px] sm:text-[12px] font-semibold text-[#1D1D1F] mt-1 tabular-nums truncate"
+                    >Crystal Accent</span
+                  >
+                </div>
+                <div class="sub-surface sub-surface-interactive p-3">
+                  <span
+                    class="block text-[10px] font-semibold uppercase tracking-[0.08em] text-[#86868B]"
+                    >Sizing / Fit</span
+                  >
+                  <span
+                    id="hero-spec-fit"
+                    class="block text-[11.5px] sm:text-[12px] font-semibold text-[#1D1D1F] mt-1 tabular-nums truncate"
+                    >US 5–9</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Bento Card: Automatic 4-Slide Crossfade + Ken Burns Carousel -->
+            <div
+              id="hero-carousel"
+              class="surface-card relative overflow-hidden min-h-[340px] sm:min-h-[400px] lg:min-h-[500px] touch-pan-y hero-stagger-4 group"
+            >
+              <div id="hero-slides-container" class="absolute inset-0"></div>
+
+              <!-- Subtle Bottom Gradient & Floating Glass Control Capsule -->
+              <div
+                class="absolute inset-x-0 bottom-0 p-4 sm:p-6 flex flex-col sm:flex-row sm:items-end justify-between gap-3 bg-gradient-to-t from-black/70 via-black/30 to-transparent"
+              >
+                <div class="text-white space-y-1">
+                  <span
+                    class="inline-flex items-center gap-1.5 text-[10px] uppercase tracking-[0.16em] text-white/85"
+                  >
+                    <span
+                      class="w-1.5 h-1.5 rounded-full bg-[#E5C17B] animate-pulse"
+                    ></span>
+                    Featured Piece
+                  </span>
+                  <p
+                    id="hero-caption"
+                    class="text-[13px] sm:text-[14px] font-medium text-white m-0"
+                  >
+                    Silver Triple-Line Ring • Sterling Silver 925
+                  </p>
+                </div>
+
+                <div
+                  class="flex flex-col gap-1.5 px-3.5 py-2 rounded-2xl bg-[#FAF8F4]/95 backdrop-blur-2xl border border-white shadow-[0_10px_28px_rgba(20,16,10,0.28)] self-start sm:self-auto shrink-0"
+                >
+                  <div class="flex items-center gap-2">
+                    <button
+                      type="button"
+                      id="hero-prev"
+                      aria-label="Previous Slide"
+                      class="w-7 h-7 rounded-full flex items-center justify-center text-[#141416] hover:bg-[#141416]/10 active:scale-90 transition cursor-pointer"
+                    >
+                      &#8592;
+                    </button>
+                    <div id="hero-dots" class="flex items-center gap-1.5"></div>
+                    <button
+                      type="button"
+                      id="hero-next"
+                      aria-label="Next Slide"
+                      class="w-7 h-7 rounded-full flex items-center justify-center text-[#141416] hover:bg-[#141416]/10 active:scale-90 transition cursor-pointer"
+                    >
+                      &#8594;
+                    </button>
+                  </div>
+                  <!-- Animated 4.5s Slide Timer Line -->
+                  <div
+                    class="w-full h-[2.5px] bg-[#141416]/15 rounded-full overflow-hidden"
+                  >
+                    <div
+                      id="hero-progress-bar"
+                      class="h-full w-full bg-[#A68242] carousel-progress-fill"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 3. SHOPPING & RESERVATION OPTIONS                                   -->
+      <!-- =================================================================== -->
+      <section id="buy" class="site-section reveal-up">
+        <div class="site-container space-y-5">
+          <div class="surface-card p-6 sm:p-10 relative overflow-hidden">
+            <div
+              class="grid grid-cols-1 lg:grid-cols-[1fr_1.45fr] gap-6 items-center"
+            >
+              <div class="space-y-3">
+                <span
+                  class="inline-block px-3 py-1 rounded-full bg-[#A68242]/12 text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[#8C6C34]"
+                >
+                  How To Buy
+                </span>
+                <h2
+                  class="font-display text-[34px] sm:text-[42px] leading-[1.05] text-[#1D1D1F] m-0"
+                >
+                  Choose your ring, reserve it, and message Rio.
+                </h2>
+                <p class="text-[13.5px] text-[#4E4B45] leading-[1.6] m-0">
+                  Select a style and ring size from the collection, then send
+                  your order details directly to Rio for availability, payment,
+                  and delivery.
+                </p>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                <div class="sub-surface sub-surface-interactive p-4 sm:p-5">
+                  <div
+                    class="w-7 h-7 rounded-full bg-[#1D1D1F] text-white text-[11px] font-semibold flex items-center justify-center"
+                  >
+                    01
+                  </div>
+                  <h3 class="font-display text-[22px] text-[#1D1D1F] m-0 mt-3">
+                    Choose
+                  </h3>
+                  <p
+                    class="text-[12.5px] text-[#4E4B45] leading-[1.55] mt-1.5 mb-0"
+                  >
+                    Pick a silver ring and confirm your US size.
+                  </p>
+                </div>
+                <div class="sub-surface sub-surface-interactive p-4 sm:p-5">
+                  <div
+                    class="w-7 h-7 rounded-full bg-[#1D1D1F] text-white text-[11px] font-semibold flex items-center justify-center"
+                  >
+                    02
+                  </div>
+                  <h3 class="font-display text-[22px] text-[#1D1D1F] m-0 mt-3">
+                    Reserve
+                  </h3>
+                  <p
+                    class="text-[12.5px] text-[#4E4B45] leading-[1.55] mt-1.5 mb-0"
+                  >
+                    Send the piece name and size through the inquiry form.
+                  </p>
+                </div>
+                <div class="sub-surface sub-surface-interactive p-4 sm:p-5">
+                  <div
+                    class="w-7 h-7 rounded-full bg-[#A68242] text-white text-[11px] font-semibold flex items-center justify-center"
+                  >
+                    03
+                  </div>
+                  <h3 class="font-display text-[22px] text-[#1D1D1F] m-0 mt-3">
+                    Receive
+                  </h3>
+                  <p
+                    class="text-[12.5px] text-[#4E4B45] leading-[1.55] mt-1.5 mb-0"
+                  >
+                    Arrange payment and pickup or delivery with Rio.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex flex-wrap items-center gap-2.5 mt-6 pt-5 border-t border-black/[0.07]"
+            >
+              <button
+                type="button"
+                onclick="openViewingModal('Calamba, Laguna')"
+                class="btn-tactile h-10 px-6 rounded-full bg-[#1D1D1F] text-white text-[12.5px] font-medium hover:bg-[#323236] shadow-sm cursor-pointer"
+              >
+                Reserve with Rio
+              </button>
+              <button
+                type="button"
+                onclick="selectCategoryAndScroll('Rings')"
+                class="btn-tactile h-10 px-5 rounded-full bg-[#F7F4EE] text-[#1D1D1F] border border-black/10 text-[12.5px] font-medium hover:bg-white cursor-pointer"
+              >
+                Browse Silver Rings
+              </button>
+            </div>
+          </div>
+
+          <!-- Complementary 3-Column Hand-Off & Silver Assurance Row -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="surface-card p-5 flex items-start gap-3.5">
+              <div
+                class="w-9 h-9 rounded-2xl bg-[#A68242]/12 text-[#8C6C34] font-semibold text-[12px] flex items-center justify-center shrink-0"
+              >
+                925
+              </div>
+              <div>
+                <h3
+                  class="font-display text-[20px] font-medium text-[#1D1D1F] m-0"
+                >
+                  Stamped Sterling Silver
+                </h3>
+                <p class="text-[12px] text-[#4E4B45] leading-[1.5] mt-1 mb-0">
+                  Every ring is personally inspected by Rio before meetup or
+                  insured courier dispatch.
+                </p>
+              </div>
+            </div>
+            <div class="surface-card p-5 flex items-start gap-3.5">
+              <div
+                class="w-9 h-9 rounded-2xl bg-[#1D1D1F] text-white font-semibold text-[11px] flex items-center justify-center shrink-0"
+              >
+                LAG
+              </div>
+              <div>
+                <h3
+                  class="font-display text-[20px] font-medium text-[#1D1D1F] m-0"
+                >
+                  Calamba, Laguna Base
+                </h3>
+                <p class="text-[12px] text-[#4E4B45] leading-[1.5] mt-1 mb-0">
+                  Same-day local rider delivery or scheduled personal hand-off
+                  around Calamba.
+                </p>
+              </div>
+            </div>
+            <div class="surface-card p-5 flex items-start gap-3.5">
+              <div
+                class="w-9 h-9 rounded-2xl bg-[#1D1D1F] text-white font-semibold text-[11px] flex items-center justify-center shrink-0"
+              >
+                MNL
+              </div>
+              <div>
+                <h3
+                  class="font-display text-[20px] font-medium text-[#1D1D1F] m-0"
+                >
+                  Metro Manila Hand-Off
+                </h3>
+                <p class="text-[12px] text-[#4E4B45] leading-[1.5] mt-1 mb-0">
+                  Direct Makati &amp; BGC viewing appointments or insured
+                  nationwide shipping.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 4. COLLECTION ARCHIVE GRID WITH RANDOM 30% OFF HIGHLIGHT            -->
+      <!-- =================================================================== -->
+      <section id="catalog" class="site-section reveal-up">
+        <div class="site-container">
+          <!-- Segmented Category Tabs + Random 30% Pick + Sort -->
+          <div
+            class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4"
+          >
+            <div
+              id="category-bar"
+              role="tablist"
+              aria-label="Jewelry Categories"
+              class="inline-flex flex-wrap items-center gap-1 p-1 rounded-full bg-white/90 backdrop-blur-md border border-black/[0.07] shadow-sm"
+            >
+              <button
+                type="button"
+                role="tab"
+                data-cat="All"
+                class="cat-pill h-8 px-4 rounded-full text-[12px] font-medium bg-[#1D1D1F] text-white transition cursor-pointer"
+              >
+                All (6)
+              </button>
+              <button
+                type="button"
+                role="tab"
+                data-cat="Rings"
+                class="cat-pill h-8 px-4 rounded-full text-[12px] font-medium text-[#515154] hover:text-[#1D1D1F] transition cursor-pointer"
+              >
+                Rings
+              </button>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                id="reroll-discount-btn"
+                title="Pick another piece for the 30% OFF feature"
+                class="btn-tactile h-9 px-4 rounded-full bg-white border border-black/[0.08] text-[12px] font-medium text-[#1D1D1F] hover:border-[#A68242]/40 shadow-sm inline-flex items-center gap-1.5 cursor-pointer"
+              >
+                <span class="w-1.5 h-1.5 rounded-full bg-[#A68242]"></span>
+                <span>New 30% Pick</span>
+              </button>
+              <label
+                for="catalog-sort"
+                class="text-[12px] font-medium text-[#86868B] ml-1"
+                >Sort</label
+              >
+              <select
+                id="catalog-sort"
+                class="h-9 px-3.5 rounded-full bg-white border border-black/[0.08] text-[12px] font-medium text-[#1D1D1F] focus:outline-none shadow-sm cursor-pointer"
+              >
+                <option value="featured">Archive Order</option>
+                <option value="price-asc">Valuation: Low to High</option>
+                <option value="price-desc">Valuation: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Symmetrical 3x2 Full-Screen Grid -->
+          <div
+            id="catalog-grid"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
+          ></div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 5. RING SIZING CALIBRATION & SOLO SELLER RIO BENTO                  -->
+      <!-- =================================================================== -->
+      <section id="ring-sizing" class="site-section reveal-up justify-between">
+        <div class="site-container my-auto">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+            <!-- Left Bento Card: Interactive Ring Size Finder -->
+            <div
+              class="surface-card p-6 sm:p-8 flex flex-col justify-between gap-6"
+            >
+              <div class="space-y-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span
+                    class="inline-block px-3 py-1 rounded-full bg-[#A68242]/10 text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[#8C6C34]"
+                    >RING SIZING</span
+                  >
+                  <span
+                    id="finder-status-badge"
+                    class="px-3 py-1 rounded-full bg-[#FAFAFC] border border-black/[0.08] text-[11px] font-semibold text-[#1D1D1F]"
+                  >
+                    US 6 • On Hand
+                  </span>
+                </div>
+
+                <h2
+                  class="font-display text-[34px] font-normal leading-[1.1] tracking-[-0.02em] text-[#1D1D1F] m-0"
+                >
+                  International Ring Size Finder
+                </h2>
+
+                <p class="text-[13.5px] text-[#515154] m-0">
+                  Adjust the inner-diameter millimeter calibration or select a
+                  row below to compare US, EU, and UK sizing.
+                </p>
+
+                <!-- Inner-Diameter MM Slider with Live Visual Ring Gauge -->
+                <div class="sub-surface p-4 flex items-center gap-4">
+                  <!-- Live Scaled Ring Circle -->
+                  <div
+                    class="w-16 h-16 rounded-2xl bg-white border border-black/[0.07] flex items-center justify-center shrink-0 shadow-xs"
+                  >
+                    <div
+                      id="visual-ring-gauge"
+                      class="rounded-full border-[3px] border-[#A68242] bg-[#A68242]/10 flex items-center justify-center transition-all duration-300"
+                      style="width: 34px; height: 34px"
+                    >
+                      <span
+                        id="visual-ring-us"
+                        class="text-[9px] font-bold text-[#1D1D1F] tabular-nums"
+                        >6</span
+                      >
+                    </div>
+                  </div>
+
+                  <div class="flex-1 space-y-2.5">
+                    <div class="flex items-center justify-between text-[12px]">
+                      <span class="text-[#86868B] font-medium"
+                        >Inner Diameter</span
+                      >
+                      <span
+                        id="finder-mm-label"
+                        class="font-semibold text-[#1D1D1F] tabular-nums"
+                        >16.5 mm • US 6 / EU 52</span
+                      >
+                    </div>
+                    <input
+                      id="ring-mm-slider"
+                      type="range"
+                      min="0"
+                      max="4"
+                      step="1"
+                      value="1"
+                      class="gold-slider"
+                      aria-label="Ring Inner Diameter Calibration"
+                    />
+                  </div>
+                </div>
+
+                <!-- 5-Row International Size Table -->
+                <div
+                  class="overflow-hidden rounded-2xl border border-black/[0.08] bg-white"
+                >
+                  <table
+                    class="w-full text-left border-collapse text-[12px] tabular-nums"
+                  >
+                    <thead>
+                      <tr
+                        class="bg-[#FAFAFC] text-[#86868B] border-b border-black/[0.08]"
+                      >
+                        <th class="py-2.5 px-3.5 font-semibold">US</th>
+                        <th class="py-2.5 px-3.5 font-semibold">EU</th>
+                        <th class="py-2.5 px-3.5 font-semibold">UK</th>
+                        <th class="py-2.5 px-3.5 font-semibold">Diameter</th>
+                        <th class="py-2.5 px-3.5 font-semibold text-right">
+                          Status
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody id="ring-size-tbody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Bento Card: Independent Seller Rio -->
+            <div
+              id="seller"
+              class="surface-card p-6 sm:p-8 flex flex-col justify-between gap-6"
+            >
+              <div class="space-y-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span
+                    class="inline-block px-3 py-1 rounded-full bg-[#A68242]/10 text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[#8C6C34]"
+                    >INDEPENDENT SELLER</span
+                  >
+                  <span class="text-[11px] font-medium text-[#86868B]"
+                    >1 Woman Seller • Silver 925</span
+                  >
+                </div>
+
+                <h2
+                  class="font-display text-[34px] font-normal leading-[1.1] tracking-[-0.02em] text-[#1D1D1F] m-0"
+                >
+                  Rio's Jewelry
+                </h2>
+
+                <p class="text-[13.5px] text-[#515154] leading-[1.6] m-0">
+                  Rio's Jewelry is run solo by independent woman seller Rio—not
+                  a salon or boutique—offering direct personal viewings and
+                  insured hand-offs across Calamba, Laguna and Metro Manila.
+                </p>
+
+                <!-- Coverage Areas: Calamba, Laguna & Metro Manila -->
+                <div class="space-y-2.5 pt-1">
+                  <div
+                    class="sub-surface sub-surface-interactive p-3.5 flex items-center justify-between gap-3"
+                  >
+                    <div>
+                      <div class="text-[13px] font-semibold text-[#1D1D1F]">
+                        Calamba, Laguna
+                      </div>
+                      <div class="text-[12px] text-[#515154]">
+                        Home-base meetups &amp; same-day local dispatch
+                      </div>
+                    </div>
+                    <button
+                      type="button"
+                      onclick="openViewingModal('Calamba, Laguna')"
+                      class="btn-tactile h-8 px-3.5 rounded-full border border-black/10 bg-white text-[11.5px] font-medium text-[#1D1D1F] hover:bg-[#FAFAFC] cursor-pointer"
+                    >
+                      Inquire
+                    </button>
+                  </div>
+
+                  <div
+                    class="sub-surface sub-surface-interactive p-3.5 flex items-center justify-between gap-3"
+                  >
+                    <div>
+                      <div class="text-[13px] font-semibold text-[#1D1D1F]">
+                        Metro Manila
+                      </div>
+                      <div class="text-[12px] text-[#515154]">
+                        Scheduled Makati &amp; BGC private hand-offs with Rio
+                      </div>
+                    </div>
+                    <button
+                      type="button"
+                      onclick="openViewingModal('Metro Manila')"
+                      class="btn-tactile h-8 px-3.5 rounded-full border border-black/10 bg-white text-[11.5px] font-medium text-[#1D1D1F] hover:bg-[#FAFAFC] cursor-pointer"
+                    >
+                      Inquire
+                    </button>
+                  </div>
+
+                  <div
+                    class="sub-surface sub-surface-interactive p-3.5 flex items-center justify-between gap-3"
+                  >
+                    <div>
+                      <div class="text-[13px] font-semibold text-[#1D1D1F]">
+                        Direct Seller Note
+                      </div>
+                      <div class="text-[12px] text-[#515154]">
+                        Every piece inspected personally by Rio
+                      </div>
+                    </div>
+                    <button
+                      type="button"
+                      onclick="openViewingModal('Direct Inquiry')"
+                      class="btn-tactile h-8 px-3.5 rounded-full border border-black/10 bg-white text-[11.5px] font-medium text-[#1D1D1F] hover:bg-[#FAFAFC] cursor-pointer"
+                    >
+                      Ask Rio
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                id="maison-viewing-btn"
+                class="btn-tactile h-10 w-full rounded-full bg-[#1D1D1F] text-white text-[12.5px] font-medium hover:bg-[#323236] shadow-sm cursor-pointer"
+              >
+                Message Rio
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Integrated Minimal Footer inside the final full-screen section -->
+        <footer
+          class="w-full mt-8 border-t border-black/[0.08] bg-white/45 backdrop-blur-xl"
+        >
+          <div
+            class="site-container min-h-[112px] py-6 pb-24 md:pb-6 flex flex-col md:flex-row md:items-center md:justify-between gap-5"
+          >
+            <div class="space-y-1">
+              <span
+                class="font-display text-[17px] font-semibold tracking-[0.22em] text-[#1D1D1F]"
+                >RIO'S JEWELRY</span
+              >
+              <p class="text-[11.5px] text-[#86868B] m-0">
+                Sterling silver rings • Personal seller in Calamba &amp; Metro Manila
+              </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5">
+              <nav class="flex items-center gap-4 text-[11.5px] font-medium" aria-label="Footer">
+                <a href="#catalog" class="text-[#515154] no-underline hover:text-[#1D1D1F]">Collection</a>
+                <a href="#ring-sizing" class="text-[#515154] no-underline hover:text-[#1D1D1F]">Size Guide</a>
+                <button type="button" onclick="openViewingModal()" class="text-[#515154] hover:text-[#1D1D1F] cursor-pointer">Contact Rio</button>
+              </nav>
+              <span class="text-[10.5px] text-[#86868B] sm:border-l sm:border-black/10 sm:pl-5">
+                &copy; 2026 Rio's Jewelry
+              </span>
+            </div>
+          </div>
+        </footer>
+      </section>
+    </main>
+
+    <!-- =================================================================== -->
+    <!-- 6. GEMOLOGICAL DOSSIER MODAL                                        -->
+    <!-- =================================================================== -->
+    <div
+      id="dossier-modal"
+      class="modal-backdrop-anim fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-black/50 backdrop-blur-md overflow-y-auto"
+    >
+      <div
+        class="modal-panel-reveal surface-card w-full max-w-3xl max-h-[92vh] overflow-y-auto grid grid-cols-1 md:grid-cols-2 relative my-auto bg-white"
+        style="box-shadow: var(--shadow-modal)"
+      >
+        <button
+          type="button"
+          id="close-dossier-modal"
+          aria-label="Close Specifications"
+          class="btn-tactile w-9 h-9 rounded-full bg-white/90 backdrop-blur-sm border border-black/10 text-[#1D1D1F] flex items-center justify-center hover:bg-[#F5F5F7] shadow-sm cursor-pointer"
+          style="position: absolute; top: 14px; right: 14px; z-index: 10"
+        >
+          &times;
+        </button>
+
+        <div class="media-frame-4x3 md:aspect-auto md:min-h-[360px]">
+          <img
+            id="dossier-img"
+            src=""
+            alt=""
+            class="w-full h-full object-cover"
+          />
+        </div>
+
+        <div class="p-6 sm:p-8 flex flex-col justify-between gap-5">
+          <div class="space-y-3">
+            <div
+              class="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#A68242]"
+            >
+              <span id="dossier-category">Rings</span>
+              <span>•</span>
+              <span id="dossier-sku" class="text-[#86868B] tabular-nums"
+                >RIO-S01S</span
+              >
+              <span
+                id="dossier-discount-badge"
+                class="hidden px-2 py-0.5 rounded-full bg-[#A68242]/15 text-[#8C6C34] text-[10px] font-semibold"
+              >
+                30% OFF
+              </span>
+            </div>
+
+            <h3
+              id="dossier-title"
+              class="font-display text-[30px] font-normal leading-[1.1] text-[#1D1D1F] m-0"
+            >
+              Silver Triple-Line Ring
+            </h3>
+
+            <div
+              id="dossier-price"
+              class="text-[15px] font-semibold text-[#1D1D1F] tabular-nums"
+            >
+              ₱10,080 ($180)
+            </div>
+
+            <p
+              id="dossier-desc"
+              class="text-[13px] text-[#515154] leading-[1.6] m-0"
+            ></p>
+
+            <!-- Silver Finish -->
+            <div class="space-y-1.5 pt-1">
+              <span
+                class="block text-[11px] font-semibold uppercase tracking-[0.08em] text-[#86868B]"
+                >Sterling Silver 925 Finish</span
+              >
+              <div id="dossier-alloys" class="flex flex-wrap gap-1.5"></div>
+            </div>
+
+            <!-- Ring Sizes or Exact Dimensions -->
+            <div id="dossier-fit-box" class="space-y-1.5 pt-1"></div>
+
+            <!-- Gemstone & Silver Specs -->
+            <div class="grid grid-cols-2 gap-2 pt-1">
+              <div class="sub-surface p-3">
+                <span
+                  class="block text-[10px] font-semibold uppercase tracking-[0.08em] text-[#86868B]"
+                  >Gemstone</span
+                >
+                <span
+                  id="dossier-gem"
+                  class="block text-[11.5px] font-medium text-[#1D1D1F] mt-0.5"
+                ></span>
+              </div>
+              <div class="sub-surface p-3">
+                <span
+                  class="block text-[10px] font-semibold uppercase tracking-[0.08em] text-[#86868B]"
+                  >Hallmark &amp; Mass</span
+                >
+                <span
+                  id="dossier-weight"
+                  class="block text-[11.5px] font-medium text-[#1D1D1F] mt-0.5"
+                ></span>
+              </div>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            id="dossier-viewing-btn"
+            class="btn-tactile h-10 w-full rounded-full bg-[#1D1D1F] text-white text-[12.5px] font-medium hover:bg-[#323236] shadow-sm cursor-pointer"
+          >
+            Message Rio About This Piece
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- 7. DIRECT SELLER INQUIRY MODAL (RIO)                                -->
+    <!-- =================================================================== -->
+    <div
+      id="viewing-modal"
+      class="modal-backdrop-anim fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-black/50 backdrop-blur-md overflow-y-auto"
+    >
+      <div
+        class="modal-panel-reveal surface-card w-full max-w-md max-h-[92vh] overflow-y-auto p-6 sm:p-8 relative my-auto bg-white"
+        style="box-shadow: var(--shadow-modal)"
+      >
+        <button
+          type="button"
+          id="close-viewing-modal"
+          aria-label="Close Inquiry Form"
+          class="btn-tactile w-9 h-9 rounded-full bg-[#FAFAFC] border border-black/10 text-[#1D1D1F] flex items-center justify-center hover:bg-[#F5F5F7] cursor-pointer"
+          style="position: absolute; top: 14px; right: 14px"
+        >
+          &times;
+        </button>
+
+        <div id="viewing-form-panel" class="space-y-4">
+          <div>
+            <span
+              class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#A68242]"
+              >DIRECT TO RIO</span
+            >
+            <h3
+              class="font-display text-[30px] font-normal leading-[1.1] text-[#1D1D1F] mt-1 m-0"
+            >
+              Inquire with Rio
+            </h3>
+            <p class="text-[13px] text-[#515154] mt-1.5 m-0">
+              Solo independent woman seller across Calamba, Laguna &amp; Metro
+              Manila. Every inquiry goes straight to Rio.
+            </p>
+          </div>
+
+          <form id="viewing-inquiry-form" class="space-y-3">
+            <div>
+              <label class="block text-[11.5px] font-medium text-[#1D1D1F] mb-1"
+                >Your Name</label
+              >
+              <input
+                type="text"
+                required
+                placeholder="Patricia Reyes"
+                class="w-full h-10 px-3.5 rounded-xl bg-[#FAFAFC] border border-black/10 text-[13px] text-[#1D1D1F] focus:outline-none focus:border-[#A68242] focus:bg-white transition"
+              />
+            </div>
+            <div>
+              <label class="block text-[11.5px] font-medium text-[#1D1D1F] mb-1"
+                >Email or Viber / Mobile</label
+              >
+              <input
+                type="text"
+                required
+                placeholder="patricia@domain.ph or +63 917..."
+                class="w-full h-10 px-3.5 rounded-xl bg-[#FAFAFC] border border-black/10 text-[13px] text-[#1D1D1F] focus:outline-none focus:border-[#A68242] focus:bg-white transition"
+              />
+            </div>
+            <div>
+              <label class="block text-[11.5px] font-medium text-[#1D1D1F] mb-1"
+                >Preferred Area</label
+              >
+              <select
+                id="viewing-salon-select"
+                class="w-full h-10 px-3.5 rounded-xl bg-[#FAFAFC] border border-black/10 text-[13px] text-[#1D1D1F] focus:outline-none focus:bg-white transition"
+              >
+                <option value="Calamba, Laguna">Calamba, Laguna</option>
+                <option value="Metro Manila">Metro Manila</option>
+                <option value="Direct Inquiry">Direct Seller Note</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[11.5px] font-medium text-[#1D1D1F] mb-1"
+                >Piece / Size Note</label
+              >
+              <input
+                type="text"
+                id="viewing-note-input"
+                placeholder="e.g., Silver Triple-Line Ring — US 6"
+                class="w-full h-10 px-3.5 rounded-xl bg-[#FAFAFC] border border-black/10 text-[13px] text-[#1D1D1F] focus:outline-none focus:border-[#A68242] focus:bg-white transition"
+              />
+            </div>
+            <button
+              type="submit"
+              class="btn-tactile h-10 w-full rounded-full bg-[#1D1D1F] text-white text-[12.5px] font-medium hover:bg-[#323236] shadow-sm cursor-pointer mt-2"
+            >
+              Send to Rio
+            </button>
+          </form>
+        </div>
+
+        <div
+          id="viewing-confirm-panel"
+          class="hidden text-center py-6 space-y-3"
+        >
+          <div
+            class="w-11 h-11 rounded-full bg-[#A68242]/12 border border-[#A68242]/30 text-[#A68242] font-semibold flex items-center justify-center mx-auto"
+          >
+            &#10003;
+          </div>
+          <h3 class="font-display text-[28px] font-normal text-[#1D1D1F] m-0">
+            Sent to Rio
+          </h3>
+          <p class="text-[13px] text-[#515154] m-0">
+            Rio will reply personally with availability and meetup options.
+          </p>
+          <button
+            type="button"
+            id="viewing-close-done"
+            class="btn-tactile h-9 px-6 rounded-full bg-[#1D1D1F] text-white text-[12px] font-medium cursor-pointer"
+          >
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- JAVASCRIPT: CAROUSEL, CATALOG, RING SIZING & ANIMATIONS             -->
+    <!-- =================================================================== -->
+    <script>
+      const PHP_RATE = 56;
+      const DISCOUNT_RATE = 0.3;
+
+      const JEWELRY_PIECES = [
+        {
+          id: "silver-triple",
+          name: "Silver Triple-Line Ring",
+          category: "Rings",
+          refCode: "RIO-S01",
+          basePrice: 180,
+          alloys: ["Sterling Silver 925"],
+          image: "assets/32f14c8f-6af2-44a9-8317-f08b827dfd7a.jpg",
+          gemSpec: "Clear crystal accents",
+          weightSpec: "Sterling Silver 925",
+          description:
+            "A polished triple-line silver ring with a delicate crystal accent for everyday wear.",
+          ringSizes: [
+            { us: "US 5", eu: "EU 49", ready: true },
+            { us: "US 6", eu: "EU 52", ready: true },
+            { us: "US 7", eu: "EU 54", ready: true },
+            { us: "US 8", eu: "EU 57", ready: true },
+            { us: "US 9", eu: "EU 59", ready: false },
+          ],
+        },
+        {
+          id: "silver-pave",
+          name: "Silver Pavé Eternity Ring",
+          category: "Rings",
+          refCode: "RIO-S02",
+          basePrice: 220,
+          alloys: ["Sterling Silver 925"],
+          image: "assets/4fd6975f-e610-4c51-9467-8de500971bf0.jpg",
+          gemSpec: "Full pavé crystal band",
+          weightSpec: "Sterling Silver 925",
+          description:
+            "A slim pavé silver band finished with a continuous line of bright crystal stones.",
+          ringSizes: [
+            { us: "US 5", eu: "EU 49", ready: true },
+            { us: "US 6", eu: "EU 52", ready: true },
+            { us: "US 7", eu: "EU 54", ready: true },
+            { us: "US 8", eu: "EU 57", ready: false },
+            { us: "US 9", eu: "EU 59", ready: false },
+          ],
+        },
+        {
+          id: "silver-knot",
+          name: "Silver Knot Ring",
+          category: "Rings",
+          refCode: "RIO-S03",
+          basePrice: 195,
+          alloys: ["Sterling Silver 925"],
+          image: "assets/af392d50-566d-4db7-be04-ebea87a14375.jpg",
+          gemSpec: "Polished silver setting",
+          weightSpec: "Sterling Silver 925",
+          description:
+            "A modern intertwined silver knot ring with a smooth, sculptural finish.",
+          ringSizes: [
+            { us: "US 5", eu: "EU 49", ready: true },
+            { us: "US 6", eu: "EU 52", ready: true },
+            { us: "US 7", eu: "EU 54", ready: true },
+            { us: "US 8", eu: "EU 57", ready: true },
+            { us: "US 9", eu: "EU 59", ready: false },
+          ],
+        },
+        {
+          id: "silver-floral",
+          name: "Silver Floral Cluster Ring",
+          category: "Rings",
+          refCode: "RIO-S04",
+          basePrice: 250,
+          alloys: ["Sterling Silver 925"],
+          image: "assets/7bfe99ac-e95d-4629-8da3-8b9310db7b21.jpg",
+          gemSpec: "Crystal floral cluster",
+          weightSpec: "Sterling Silver 925",
+          description:
+            "A sparkling floral-cluster silver ring with a graceful split-shank style.",
+          ringSizes: [
+            { us: "US 5", eu: "EU 49", ready: true },
+            { us: "US 6", eu: "EU 52", ready: true },
+            { us: "US 7", eu: "EU 54", ready: true },
+            { us: "US 8", eu: "EU 57", ready: false },
+            { us: "US 9", eu: "EU 59", ready: false },
+          ],
+        },
+        {
+          id: "silver-infinity",
+          name: "Silver Infinity Ring",
+          category: "Rings",
+          refCode: "RIO-S05",
+          basePrice: 210,
+          alloys: ["Sterling Silver 925"],
+          image: "assets/eb1745b5-c128-4049-a4e1-ea5de51afc00.jpg",
+          gemSpec: "Crystal infinity accent",
+          weightSpec: "Sterling Silver 925",
+          description:
+            "An elegant silver infinity ring symbolizing forever, crafted for stacking or wearing alone.",
+          ringSizes: [
+            { us: "US 5", eu: "EU 49", ready: true },
+            { us: "US 6", eu: "EU 52", ready: true },
+            { us: "US 7", eu: "EU 54", ready: true },
+            { us: "US 8", eu: "EU 57", ready: true },
+            { us: "US 9", eu: "EU 59", ready: false },
+          ],
+        },
+        {
+          id: "silver-leaf",
+          name: "Silver Leaf Ring",
+          category: "Rings",
+          refCode: "RIO-S06",
+          basePrice: 205,
+          alloys: ["Sterling Silver 925"],
+          image: "assets/7b291aa0-c554-4e6f-92f2-b87061a73ba9.jpg",
+          gemSpec: "Crystal leaf detail",
+          weightSpec: "Sterling Silver 925",
+          description:
+            "A nature-inspired silver ring with a fine crystal leaf and polished side detail.",
+          ringSizes: [
+            { us: "US 5", eu: "EU 49", ready: true },
+            { us: "US 6", eu: "EU 52", ready: true },
+            { us: "US 7", eu: "EU 54", ready: true },
+            { us: "US 8", eu: "EU 57", ready: false },
+            { us: "US 9", eu: "EU 59", ready: false },
+          ],
+        },
+      ];
+
+      const HERO_SLIDES = [
+        {
+          pieceId: "silver-triple",
+          eyebrow: "RIO'S JEWELRY • SILVER COLLECTION",
+          title:
+            'Silver Style in <span class="italic text-[#A68242]">Every Detail</span>',
+          subtitle:
+            "A hand-picked sterling silver ring collection available for direct order and personal hand-off.",
+          alloy: "Sterling Silver 925",
+          stone: "Crystal Accent",
+          fit: "US 5–9",
+          caption: "Silver Triple-Line Ring • Sterling Silver 925",
+          image: "assets/32f14c8f-6af2-44a9-8317-f08b827dfd7a.jpg",
+        },
+        {
+          pieceId: "silver-pave",
+          eyebrow: "RIO'S JEWELRY • SPARKLING SILVER",
+          title:
+            'A Pavé <span class="italic text-[#A68242]">Silver Glow</span>',
+          subtitle:
+            "Bright crystal details set in polished sterling silver for gifting or everyday sparkle.",
+          alloy: "Sterling Silver 925",
+          stone: "Pavé Crystal",
+          fit: "US 5–9",
+          caption: "Silver Pavé Eternity Ring • Sterling Silver 925",
+          image: "assets/4fd6975f-e610-4c51-9467-8de500971bf0.jpg",
+        },
+        {
+          pieceId: "silver-floral",
+          eyebrow: "RIO'S JEWELRY • FLORAL EDIT",
+          title: 'Nature, in <span class="italic text-[#A68242]">Silver</span>',
+          subtitle:
+            "Floral and leaf-inspired rings selected for birthdays, milestones, and everyday styling.",
+          alloy: "Sterling Silver 925",
+          stone: "Crystal Cluster",
+          fit: "US 5–9",
+          caption: "Silver Floral Cluster Ring • Sterling Silver 925",
+          image: "assets/7bfe99ac-e95d-4629-8da3-8b9310db7b21.jpg",
+        },
+        {
+          pieceId: "silver-infinity",
+          eyebrow: "RIO'S JEWELRY • GIFTING EDIT",
+          title:
+            'Meaningful <span class="italic text-[#A68242]">Silver Rings</span>',
+          subtitle:
+            "Choose a style, select your size, and message Rio to reserve and arrange delivery.",
+          alloy: "Sterling Silver 925",
+          stone: "Crystal Detail",
+          fit: "US 5–9",
+          caption: "Silver Infinity Ring • Sterling Silver 925",
+          image: "assets/eb1745b5-c128-4049-a4e1-ea5de51afc00.jpg",
+        },
+      ];
+
+      const ALLOY_META = {
+        "Sterling Silver 925": { color: "#D9DCE0", code: "S", delta: 0 },
+      };
+
+      const RING_SIZE_CHART = [
+        {
+          us: "US 5",
+          eu: "EU 49",
+          uk: "J½",
+          mm: "15.7 mm",
+          gaugePx: 28,
+          status: "On Hand",
+          ready: true,
+        },
+        {
+          us: "US 6",
+          eu: "EU 52",
+          uk: "L½",
+          mm: "16.5 mm",
+          gaugePx: 33,
+          status: "On Hand",
+          ready: true,
+        },
+        {
+          us: "US 7",
+          eu: "EU 54",
+          uk: "N½",
+          mm: "17.3 mm",
+          gaugePx: 38,
+          status: "On Hand",
+          ready: true,
+        },
+        {
+          us: "US 8",
+          eu: "EU 57",
+          uk: "P½",
+          mm: "18.1 mm",
+          gaugePx: 43,
+          status: "On Hand",
+          ready: true,
+        },
+        {
+          us: "US 9",
+          eu: "EU 59",
+          uk: "R½",
+          mm: "19.0 mm",
+          gaugePx: 48,
+          status: "Custom Order",
+          ready: false,
+        },
+      ];
+
+      const appState = {
+        slideIndex: 0,
+        carouselTimer: null,
+        activeCategory: "All",
+        sortBy: "featured",
+        selectedAlloy: {},
+        selectedRingSize: {},
+        activeDossierPieceId: null,
+        activeSizeRowIndex: 1,
+        discountedPieceId: null,
+      };
+
+      JEWELRY_PIECES.forEach((piece) => {
+        appState.selectedAlloy[piece.id] = piece.alloys[0];
+        if (piece.ringSizes && piece.ringSizes.length) {
+          const defaultSize =
+            piece.ringSizes.find((s) => s.us === "US 6") || piece.ringSizes[0];
+          appState.selectedRingSize[piece.id] = defaultSize.us;
+        }
+      });
+
+      function pickRandomDiscountPiece(excludeId = null) {
+        const pool = excludeId
+          ? JEWELRY_PIECES.filter((p) => p.id !== excludeId)
+          : JEWELRY_PIECES;
+        const chosen = pool[Math.floor(Math.random() * pool.length)];
+        appState.discountedPieceId = chosen.id;
+      }
+
+      function isPieceDiscounted(piece) {
+        return piece.id === appState.discountedPieceId;
+      }
+
+      function getOriginalUsdPrice(piece) {
+        const alloy = appState.selectedAlloy[piece.id] || piece.alloys[0];
+        const delta = ALLOY_META[alloy] ? ALLOY_META[alloy].delta : 0;
+        return piece.basePrice + delta;
+      }
+
+      function getPiecePrice(piece) {
+        const original = getOriginalUsdPrice(piece);
+        if (isPieceDiscounted(piece)) {
+          return Math.round(original * (1 - DISCOUNT_RATE));
+        }
+        return original;
+      }
+
+      function formatDualPrice(usdAmount) {
+        const phpAmount = Math.round(usdAmount * PHP_RATE);
+        return `₱${phpAmount.toLocaleString("en-PH")} ($${usdAmount.toLocaleString("en-US")})`;
+      }
+
+      function getPieceSku(piece) {
+        const alloy = appState.selectedAlloy[piece.id] || piece.alloys[0];
+        const suffix = ALLOY_META[alloy] ? ALLOY_META[alloy].code : "S";
+        return `${piece.refCode}${suffix}`;
+      }
+
+      function applyImageFallback(imgEl, label) {
+        if (!imgEl || imgEl.dataset.fallbackApplied === "true") return;
+        imgEl.dataset.fallbackApplied = "true";
+        const safeLabel = (label || "Rio's Jewelry").replace(/[<>&'"]/g, "");
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+        <rect width="800" height="600" fill="#EFECE6"/>
+        <circle cx="400" cy="270" r="64" fill="none" stroke="#A68242" stroke-width="2"/>
+        <text x="400" y="375" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#1D1D1F">${safeLabel}</text>
+      </svg>`;
+        imgEl.src =
+          "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+      }
+
+      /* ------------------------------------------------------------------- */
+      /* AUTOMATIC HERO CAROUSEL (4.5s CADENCE + LIVE PROGRESS BAR)          */
+      /* ------------------------------------------------------------------- */
+      function resetCarouselProgressBar(paused = false) {
+        const bar = document.getElementById("hero-progress-bar");
+        if (!bar) return;
+        bar.classList.remove("carousel-progress-fill");
+        void bar.offsetWidth;
+        bar.classList.add("carousel-progress-fill");
+        bar.classList.toggle("is-paused", paused);
+      }
+
+      function initHeroCarousel() {
+        const slidesContainer = document.getElementById(
+          "hero-slides-container",
+        );
+        const dotsContainer = document.getElementById("hero-dots");
+
+        slidesContainer.innerHTML = HERO_SLIDES.map(
+          (slide, idx) => `
+        <div class="hero-slide ${idx === 0 ? "is-active" : ""}" data-slide-idx="${idx}">
+          <img src="${slide.image}" alt="${slide.caption}" onerror="applyImageFallback(this, 'Rio\\'s Jewelry')">
+        </div>
+      `,
+        ).join("");
+
+        dotsContainer.innerHTML = HERO_SLIDES.map(
+          (_, idx) => `
+        <button
+          type="button"
+          aria-label="Go to slide ${idx + 1}"
+          onclick="goToHeroSlide(${idx})"
+          class="hero-dot h-1.5 rounded-full transition-all duration-300 cursor-pointer ${idx === 0 ? "w-5 bg-[#141416]" : "w-1.5 bg-[#141416]/25"}"
+        ></button>
+      `,
+        ).join("");
+
+        document.getElementById("hero-prev").addEventListener("click", () => {
+          goToHeroSlide(
+            (appState.slideIndex - 1 + HERO_SLIDES.length) % HERO_SLIDES.length,
+          );
+          startHeroAutoplay();
+        });
+
+        document.getElementById("hero-next").addEventListener("click", () => {
+          goToHeroSlide((appState.slideIndex + 1) % HERO_SLIDES.length);
+          startHeroAutoplay();
+        });
+
+        document
+          .getElementById("hero-dossier-btn")
+          .addEventListener("click", () => {
+            const currentSlide = HERO_SLIDES[appState.slideIndex];
+            openDossierModal(currentSlide.pieceId);
+          });
+
+        const carouselEl = document.getElementById("hero-carousel");
+        carouselEl.addEventListener("mouseenter", () => {
+          stopHeroAutoplay();
+          const bar = document.getElementById("hero-progress-bar");
+          if (bar) bar.classList.add("is-paused");
+        });
+        carouselEl.addEventListener("mouseleave", () => {
+          startHeroAutoplay();
+        });
+
+        let touchStartX = 0;
+        carouselEl.addEventListener(
+          "touchstart",
+          (e) => {
+            touchStartX = e.changedTouches[0].clientX;
+            stopHeroAutoplay();
+          },
+          { passive: true },
+        );
+
+        carouselEl.addEventListener(
+          "touchend",
+          (e) => {
+            const deltaX = e.changedTouches[0].clientX - touchStartX;
+            if (Math.abs(deltaX) > 40) {
+              if (deltaX < 0) {
+                goToHeroSlide((appState.slideIndex + 1) % HERO_SLIDES.length);
+              } else {
+                goToHeroSlide(
+                  (appState.slideIndex - 1 + HERO_SLIDES.length) %
+                    HERO_SLIDES.length,
+                );
+              }
+            }
+            startHeroAutoplay();
+          },
+          { passive: true },
+        );
+
+        syncHeroSlideContent(0, false);
+        startHeroAutoplay();
+      }
+
+      function goToHeroSlide(index) {
+        appState.slideIndex = index;
+        document.querySelectorAll(".hero-slide").forEach((el, idx) => {
+          el.classList.toggle("is-active", idx === index);
+        });
+        document.querySelectorAll(".hero-dot").forEach((dot, idx) => {
+          dot.className = `hero-dot h-1.5 rounded-full transition-all duration-300 cursor-pointer ${
+            idx === index ? "w-5 bg-[#141416]" : "w-1.5 bg-[#141416]/25"
+          }`;
+        });
+        syncHeroSlideContent(index, true);
+        resetCarouselProgressBar(false);
+      }
+
+      function syncHeroSlideContent(index, animate = true) {
+        const slide = HERO_SLIDES[index];
+        const copyBlock = document.getElementById("hero-copy-block");
+        const captionEl = document.getElementById("hero-caption");
+
+        if (animate && copyBlock) {
+          copyBlock.classList.remove("animate-text-sync");
+          void copyBlock.offsetWidth;
+          copyBlock.classList.add("animate-text-sync");
+        }
+        if (animate && captionEl) {
+          captionEl.classList.remove("animate-text-sync");
+          void captionEl.offsetWidth;
+          captionEl.classList.add("animate-text-sync");
+        }
+
+        document.getElementById("hero-eyebrow").textContent = slide.eyebrow;
+        document.getElementById("hero-index").textContent =
+          `0${index + 1} / 0${HERO_SLIDES.length}`;
+        document.getElementById("hero-title").innerHTML = slide.title;
+        document.getElementById("hero-subtitle").textContent = slide.subtitle;
+        document.getElementById("hero-spec-alloy").textContent = slide.alloy;
+        document.getElementById("hero-spec-stone").textContent = slide.stone;
+        document.getElementById("hero-spec-fit").textContent = slide.fit;
+        captionEl.textContent = slide.caption;
+      }
+
+      function startHeroAutoplay() {
+        stopHeroAutoplay();
+        resetCarouselProgressBar(false);
+        appState.carouselTimer = setInterval(() => {
+          goToHeroSlide((appState.slideIndex + 1) % HERO_SLIDES.length);
+        }, 4500);
+      }
+
+      function stopHeroAutoplay() {
+        if (appState.carouselTimer) {
+          clearInterval(appState.carouselTimer);
+          appState.carouselTimer = null;
+        }
+      }
+
+      /* ------------------------------------------------------------------- */
+      /* CATALOG RENDERING, ALLOY FINISHES, RING SIZES & 30% OFF             */
+      /* ------------------------------------------------------------------- */
+      function renderCatalog(animateCards = true) {
+        const grid = document.getElementById("catalog-grid");
+        let list = [...JEWELRY_PIECES];
+
+        if (appState.activeCategory !== "All") {
+          list = list.filter(
+            (item) => item.category === appState.activeCategory,
+          );
+        }
+
+        if (appState.sortBy === "price-asc") {
+          list.sort((a, b) => getPiecePrice(a) - getPiecePrice(b));
+        } else if (appState.sortBy === "price-desc") {
+          list.sort((a, b) => getPiecePrice(b) - getPiecePrice(a));
+        } else if (appState.sortBy === "name-asc") {
+          list.sort((a, b) => a.name.localeCompare(b.name));
+        }
+
+        grid.innerHTML = list
+          .map((piece, cardIdx) => {
+            const currentAlloy = appState.selectedAlloy[piece.id];
+            const discounted = isPieceDiscounted(piece);
+            const originalUsd = getOriginalUsdPrice(piece);
+            const finalUsd = getPiecePrice(piece);
+            const sku = getPieceSku(piece);
+
+            const priceBlockHtml = discounted
+              ? `<div class="mt-1 tabular-nums flex flex-wrap items-baseline gap-x-1.5">
+               <span class="text-[11.5px] text-[#86868B] line-through">${formatDualPrice(originalUsd)}</span>
+               <span class="text-[13.5px] font-semibold text-[#A68242]">${formatDualPrice(finalUsd)}</span>
+             </div>`
+              : `<div class="text-[13.5px] font-medium text-[#515154] mt-1 tabular-nums">${formatDualPrice(finalUsd)}</div>`;
+
+            const discountRibbonHtml = discounted
+              ? `<span class="discount-pill-glow absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#1D1D1F]/92 text-white text-[10.5px] font-semibold tracking-[0.06em] uppercase backdrop-blur-md">
+               30% OFF
+             </span>`
+              : "";
+
+            let fitRowHtml = "";
+            if (piece.ringSizes) {
+              const activeSize = appState.selectedRingSize[piece.id];
+              const sizeObj =
+                piece.ringSizes.find((s) => s.us === activeSize) ||
+                piece.ringSizes[0];
+              fitRowHtml = `
+            <div class="pt-2.5 border-t border-black/[0.06] space-y-2">
+              <div class="flex items-center justify-between text-[11px]">
+                <span class="text-[#86868B] font-medium">Ring Sizes</span>
+                <span class="font-semibold ${sizeObj.ready ? "text-[#1D1D1F]" : "text-[#A68242]"}">
+                  ${sizeObj.eu} • ${sizeObj.ready ? "On Hand" : "Custom Order"}
+                </span>
+              </div>
+              <div class="flex flex-wrap items-center gap-1.5 tabular-nums">
+                ${piece.ringSizes
+                  .map((s) => {
+                    const isSel = s.us === activeSize;
+                    return `
+                    <button
+                      type="button"
+                      onclick="setCardRingSize('${piece.id}', '${s.us}')"
+                      class="btn-tactile h-7 min-w-[28px] px-2.5 rounded-full text-[11px] font-medium cursor-pointer ${
+                        isSel
+                          ? "bg-[#1D1D1F] text-white shadow-xs"
+                          : "bg-[#FAFAFC] text-[#515154] border border-black/[0.08] hover:text-[#1D1D1F] hover:bg-white"
+                      }"
+                    >${s.us.replace("US ", "")}</button>
+                  `;
+                  })
+                  .join("")}
+              </div>
+            </div>
+          `;
+            }
+
+            const animAttr = animateCards
+              ? `catalog-card-anim" style="animation-delay: ${cardIdx * 55}ms;`
+              : "";
+
+            return `
+          <article class="surface-card product-card overflow-hidden flex flex-col justify-between ${animAttr}">
+            <div>
+              <div class="media-frame-4x3 cursor-pointer" onclick="openDossierModal('${piece.id}')">
+                <img
+                  src="${piece.image}"
+                  alt="${piece.name}"
+                  loading="lazy"
+                  onerror="applyImageFallback(this, '${piece.name.replace(/'/g, "")}')"
+                  class="w-full h-full object-cover transition duration-700 ease-out hover:scale-105"
+                >
+                ${discountRibbonHtml}
+              </div>
+
+              <div class="p-3.5 space-y-2">
+                <div class="flex items-center justify-between gap-2 text-[10.5px] text-[#86868B]">
+                  <span class="uppercase tracking-[0.08em] font-semibold text-[#A68242]">${piece.category}</span>
+                  <span class="tabular-nums">${sku}</span>
+                </div>
+
+                <div>
+                  <h3 class="font-display text-[20px] font-medium leading-[1.15] text-[#1D1D1F] m-0">
+                    ${piece.name}
+                  </h3>
+                  ${priceBlockHtml}
+                </div>
+
+                <!-- Sterling Silver 925 Swatch -->
+                <div class="flex items-center gap-2">
+                  ${piece.alloys
+                    .map((alloy) => {
+                      const active = alloy === currentAlloy;
+                      return `
+                      <button
+                        type="button"
+                        title="${alloy}"
+                        aria-label="${alloy}"
+                        onclick="setCardAlloy('${piece.id}', '${alloy}')"
+                        class="w-4 h-4 rounded-full border transition cursor-pointer ${
+                          active
+                            ? "ring-2 ring-offset-1 ring-[#1D1D1F] border-white"
+                            : "border-black/15 opacity-80 hover:opacity-100"
+                        }"
+                        style="background-color: ${ALLOY_META[alloy].color};"
+                      ></button>
+                    `;
+                    })
+                    .join("")}
+                  <span class="text-[11px] text-[#86868B] ml-0.5 truncate">${currentAlloy}</span>
+                </div>
+
+                <!-- Ring Sizes (US 5-9) -->
+                ${fitRowHtml}
+              </div>
+            </div>
+
+            <div class="px-3.5 pb-3.5 pt-0.5 grid grid-cols-2 gap-2">
+              <button
+                type="button"
+                onclick="openDossierModal('${piece.id}')"
+                class="btn-tactile h-8.5 py-1.5 rounded-full bg-[#FAFAFC] hover:bg-white text-[#1D1D1F] border border-black/10 text-[11.5px] font-medium cursor-pointer"
+              >
+                Details
+              </button>
+              <button
+                type="button"
+                onclick="openViewingModal('', '${piece.name} — ${appState.selectedRingSize[piece.id] || piece.ringSizes[0].us}')"
+                class="btn-tactile h-8.5 py-1.5 rounded-full bg-[#1D1D1F] hover:bg-[#323236] text-white text-[11.5px] font-medium shadow-xs cursor-pointer"
+              >
+                Buy / Reserve
+              </button>
+            </div>
+          </article>
+        `;
+          })
+          .join("");
+      }
+
+      function setCardAlloy(pieceId, alloy) {
+        appState.selectedAlloy[pieceId] = alloy;
+        renderCatalog(false);
+        if (appState.activeDossierPieceId === pieceId) {
+          syncDossierView(pieceId);
+        }
+      }
+
+      function setCardRingSize(pieceId, sizeUs) {
+        appState.selectedRingSize[pieceId] = sizeUs;
+        renderCatalog(false);
+        if (appState.activeDossierPieceId === pieceId) {
+          syncDossierView(pieceId);
+        }
+      }
+
+      function setCategoryFilter(category) {
+        appState.activeCategory = category;
+        document.querySelectorAll(".cat-pill").forEach((btn) => {
+          const isSelected = btn.dataset.cat === category;
+          btn.className = `cat-pill h-8 px-4 rounded-full text-[12px] font-medium transition cursor-pointer ${
+            isSelected
+              ? "bg-[#1D1D1F] text-white shadow-xs"
+              : "text-[#515154] hover:text-[#1D1D1F]"
+          }`;
+        });
+        renderCatalog(true);
+      }
+
+      function selectCategoryAndScroll(category) {
+        setCategoryFilter(category);
+        document
+          .querySelectorAll(".nav-item-btn, .ios-dock-item")
+          .forEach((el) => {
+            el.classList.toggle("is-active", el.dataset.navCat === category);
+          });
+        const catalogEl = document.getElementById("catalog");
+        if (catalogEl) catalogEl.scrollIntoView({ behavior: "smooth" });
+      }
+
+      function setActiveNavSection(sectionKey) {
+        document
+          .querySelectorAll(".nav-item-btn, .ios-dock-item")
+          .forEach((el) => {
+            el.classList.toggle("is-active", el.dataset.nav === sectionKey);
+          });
+      }
+
+      /* ------------------------------------------------------------------- */
+      /* RING SIZE FINDER CALIBRATION + VISUAL GAUGE                         */
+      /* ------------------------------------------------------------------- */
+      function renderRingSizeFinder() {
+        const idx = appState.activeSizeRowIndex;
+        const row = RING_SIZE_CHART[idx];
+
+        document.getElementById("ring-mm-slider").value = idx;
+        document.getElementById("finder-mm-label").textContent =
+          `${row.mm} • ${row.us} / ${row.eu}`;
+        document.getElementById("finder-status-badge").textContent =
+          `${row.us} • ${row.status}`;
+
+        const gaugeEl = document.getElementById("visual-ring-gauge");
+        const gaugeTextEl = document.getElementById("visual-ring-us");
+        if (gaugeEl && gaugeTextEl) {
+          gaugeEl.style.width = `${row.gaugePx}px`;
+          gaugeEl.style.height = `${row.gaugePx}px`;
+          gaugeTextEl.textContent = row.us.replace("US ", "");
+        }
+
+        const tbody = document.getElementById("ring-size-tbody");
+        tbody.innerHTML = RING_SIZE_CHART.map((item, rowIdx) => {
+          const selected = rowIdx === idx;
+          return `
+          <tr
+            onclick="selectRingSizeRow(${rowIdx})"
+            class="border-b border-black/[0.06] last:border-b-0 cursor-pointer transition-colors duration-200 ${
+              selected
+                ? "bg-[#1D1D1F] text-white"
+                : "bg-white text-[#1D1D1F] hover:bg-[#FAFAFC]"
+            }"
+          >
+            <td class="py-2.5 px-3.5 font-semibold">${item.us}</td>
+            <td class="py-2.5 px-3.5">${item.eu}</td>
+            <td class="py-2.5 px-3.5">${item.uk}</td>
+            <td class="py-2.5 px-3.5">${item.mm}</td>
+            <td class="py-2.5 px-3.5 text-right font-medium ${
+              selected
+                ? "text-white"
+                : item.ready
+                  ? "text-[#1D1D1F]"
+                  : "text-[#A68242]"
+            }">${item.status}</td>
+          </tr>
+        `;
+        }).join("");
+      }
+
+      function selectRingSizeRow(idx) {
+        appState.activeSizeRowIndex = idx;
+        renderRingSizeFinder();
+      }
+
+      /* ------------------------------------------------------------------- */
+      /* GEMOLOGICAL DOSSIER MODAL & DIRECT SELLER INQUIRY MODAL             */
+      /* ------------------------------------------------------------------- */
+      function openDossierModal(pieceId) {
+        const piece = JEWELRY_PIECES.find((p) => p.id === pieceId);
+        if (!piece) return;
+        appState.activeDossierPieceId = pieceId;
+
+        const img = document.getElementById("dossier-img");
+        img.src = piece.image;
+        img.alt = piece.name;
+        img.onerror = () => applyImageFallback(img, piece.name);
+
+        document.getElementById("dossier-category").textContent =
+          piece.category;
+        document.getElementById("dossier-title").textContent = piece.name;
+        document.getElementById("dossier-desc").textContent = piece.description;
+        document.getElementById("dossier-gem").textContent = piece.gemSpec;
+        document.getElementById("dossier-weight").textContent =
+          piece.weightSpec;
+
+        syncDossierView(pieceId);
+
+        const modal = document.getElementById("dossier-modal");
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+      }
+
+      function syncDossierView(pieceId) {
+        const piece = JEWELRY_PIECES.find((p) => p.id === pieceId);
+        if (!piece) return;
+
+        const activeAlloy = appState.selectedAlloy[piece.id];
+        const discounted = isPieceDiscounted(piece);
+        const origUsd = getOriginalUsdPrice(piece);
+        const finalUsd = getPiecePrice(piece);
+
+        document.getElementById("dossier-sku").textContent = getPieceSku(piece);
+        const badgeEl = document.getElementById("dossier-discount-badge");
+        badgeEl.classList.toggle("hidden", !discounted);
+
+        const priceEl = document.getElementById("dossier-price");
+        if (discounted) {
+          priceEl.innerHTML = `
+          <span class="line-through text-[#86868B] font-normal mr-2">${formatDualPrice(origUsd)}</span>
+          <span class="text-[#A68242]">${formatDualPrice(finalUsd)}</span>
+        `;
+        } else {
+          priceEl.textContent = formatDualPrice(finalUsd);
+        }
+
+        document.getElementById("dossier-alloys").innerHTML = piece.alloys
+          .map((alloy) => {
+            const selected = alloy === activeAlloy;
+            return `
+          <button
+            type="button"
+            onclick="setCardAlloy('${piece.id}', '${alloy}')"
+            class="h-8 px-3 rounded-full text-[11.5px] font-medium inline-flex items-center gap-2 transition cursor-pointer ${
+              selected
+                ? "bg-[#1D1D1F] text-white"
+                : "bg-[#FAFAFC] text-[#1D1D1F] border border-black/10 hover:bg-[#F5F5F7]"
+            }"
+          >
+            <span class="w-2.5 h-2.5 rounded-full border border-black/15" style="background-color: ${ALLOY_META[alloy].color};"></span>
+            <span>${alloy}</span>
+          </button>
+        `;
+          })
+          .join("");
+
+        const fitBox = document.getElementById("dossier-fit-box");
+        if (piece.ringSizes) {
+          const activeSize = appState.selectedRingSize[piece.id];
+          const activeObj =
+            piece.ringSizes.find((s) => s.us === activeSize) ||
+            piece.ringSizes[0];
+          fitBox.innerHTML = `
+          <div class="flex items-center justify-between text-[11px]">
+            <span class="font-semibold uppercase tracking-[0.08em] text-[#86868B]">Available Ring Sizes</span>
+            <span class="font-medium ${activeObj.ready ? "text-[#1D1D1F]" : "text-[#A68242]"}">
+              ${activeObj.us} (${activeObj.eu}) — ${activeObj.ready ? "On Hand" : "Custom Order"}
+            </span>
+          </div>
+          <div class="grid grid-cols-5 gap-1.5 tabular-nums">
+            ${piece.ringSizes
+              .map((s) => {
+                const sel = s.us === activeSize;
+                return `
+                <button
+                  type="button"
+                  onclick="setCardRingSize('${piece.id}', '${s.us}')"
+                  class="btn-tactile py-1.5 px-1 rounded-xl text-center cursor-pointer ${
+                    sel
+                      ? "bg-[#1D1D1F] text-white"
+                      : "bg-[#FAFAFC] text-[#1D1D1F] border border-black/10 hover:bg-[#F5F5F7]"
+                  }"
+                >
+                  <span class="block text-[11px] font-semibold">${s.us}</span>
+                  <span class="block text-[9.5px] opacity-75">${s.eu}</span>
+                </button>
+              `;
+              })
+              .join("")}
+          </div>
+        `;
+        }
+
+        document.getElementById("dossier-viewing-btn").onclick = () => {
+          const sizeNote = piece.ringSizes
+            ? ` — ${appState.selectedRingSize[piece.id]}`
+            : "";
+          const saleNote = discounted ? " [30% OFF]" : "";
+          closeDossierModal();
+          openViewingModal(
+            "",
+            `${piece.name} (${activeAlloy}${sizeNote})${saleNote}`,
+          );
+        };
+      }
+
+      function closeDossierModal() {
+        const modal = document.getElementById("dossier-modal");
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+        appState.activeDossierPieceId = null;
+      }
+
+      function openViewingModal(areaName = "", pieceNote = "") {
+        document
+          .getElementById("viewing-form-panel")
+          .classList.remove("hidden");
+        document
+          .getElementById("viewing-confirm-panel")
+          .classList.add("hidden");
+        if (areaName) {
+          document.getElementById("viewing-salon-select").value = areaName;
+        }
+        if (pieceNote) {
+          document.getElementById("viewing-note-input").value = pieceNote;
+        }
+        const modal = document.getElementById("viewing-modal");
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+      }
+
+      function closeViewingModal() {
+        const modal = document.getElementById("viewing-modal");
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      }
+
+      /* ------------------------------------------------------------------- */
+      /* SCROLL REVEAL OBSERVER & SCROLL PROGRESS                            */
+      /* ------------------------------------------------------------------- */
+      function initScrollAnimations() {
+        const progressEl = document.getElementById("scroll-progress");
+        const topNavEl = document.getElementById("top-nav");
+
+        window.addEventListener(
+          "scroll",
+          () => {
+            const scrollTop = window.scrollY;
+            const docHeight =
+              document.documentElement.scrollHeight - window.innerHeight;
+            if (progressEl && docHeight > 0) {
+              const pct = Math.min(
+                100,
+                Math.max(0, (scrollTop / docHeight) * 100),
+              );
+              progressEl.style.width = `${pct}%`;
+            }
+            if (topNavEl) {
+              topNavEl.classList.toggle("is-scrolled", scrollTop > 16);
+            }
+          },
+          { passive: true },
+        );
+
+        const revealTargets = document.querySelectorAll(".reveal-up");
+        const sections = document.querySelectorAll("section.site-section");
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12 },
+          );
+          revealTargets.forEach((el) => observer.observe(el));
+
+          const sectionSpy = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  const id = entry.target.id;
+                  if (id === "catalog") {
+                    document
+                      .querySelectorAll(".nav-item-btn, .ios-dock-item")
+                      .forEach((el) => {
+                        el.classList.toggle(
+                          "is-active",
+                          el.dataset.navCat === "Rings",
+                        );
+                      });
+                  } else {
+                    setActiveNavSection(id);
+                  }
+                }
+              });
+            },
+            { threshold: 0.55 },
+          );
+          sections.forEach((sec) => sectionSpy.observe(sec));
+        } else {
+          revealTargets.forEach((el) => el.classList.add("is-visible"));
+        }
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        pickRandomDiscountPiece();
+        initHeroCarousel();
+        renderCatalog(true);
+        renderRingSizeFinder();
+        initScrollAnimations();
+
+        document.querySelectorAll(".cat-pill").forEach((btn) => {
+          btn.addEventListener("click", () =>
+            setCategoryFilter(btn.dataset.cat),
+          );
+        });
+
+        document
+          .getElementById("reroll-discount-btn")
+          .addEventListener("click", () => {
+            pickRandomDiscountPiece(appState.discountedPieceId);
+            renderCatalog(true);
+          });
+
+        document
+          .getElementById("catalog-sort")
+          .addEventListener("change", (e) => {
+            appState.sortBy = e.target.value;
+            renderCatalog(true);
+          });
+
+        document
+          .getElementById("ring-mm-slider")
+          .addEventListener("input", (e) => {
+            selectRingSizeRow(Number(e.target.value));
+          });
+
+        document
+          .getElementById("nav-viewing-cta")
+          .addEventListener("click", () => openViewingModal());
+        document
+          .getElementById("maison-viewing-btn")
+          .addEventListener("click", () => openViewingModal());
+
+        document
+          .getElementById("close-dossier-modal")
+          .addEventListener("click", closeDossierModal);
+        document
+          .getElementById("dossier-modal")
+          .addEventListener("click", (e) => {
+            if (e.target.id === "dossier-modal") closeDossierModal();
+          });
+
+        document
+          .getElementById("close-viewing-modal")
+          .addEventListener("click", closeViewingModal);
+        document
+          .getElementById("viewing-close-done")
+          .addEventListener("click", closeViewingModal);
+        document
+          .getElementById("viewing-modal")
+          .addEventListener("click", (e) => {
+            if (e.target.id === "viewing-modal") closeViewingModal();
+          });
+
+        document
+          .getElementById("viewing-inquiry-form")
+          .addEventListener("submit", (e) => {
+            e.preventDefault();
+            document
+              .getElementById("viewing-form-panel")
+              .classList.add("hidden");
+            document
+              .getElementById("viewing-confirm-panel")
+              .classList.remove("hidden");
+          });
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") {
+            closeDossierModal();
+            closeViewingModal();
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
