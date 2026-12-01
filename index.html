@@ -354,14 +354,21 @@
         display: flex;
         flex-direction: column;
         justify-content: center;
-        padding-top: 24px;
-        padding-bottom: 24px;
+        padding-top: 32px;
+        padding-bottom: 32px;
+      }
+
+      @media (min-width: 640px) {
+        .site-section {
+          padding-top: 40px;
+          padding-bottom: 40px;
+        }
       }
 
       @media (min-width: 1024px) {
         .site-section {
-          padding-top: 32px;
-          padding-bottom: 32px;
+          padding-top: 48px;
+          padding-bottom: 48px;
         }
       }
 
@@ -808,7 +815,7 @@
             data-nav="buy"
             onclick="setActiveNavSection('buy')"
             class="nav-item-btn"
-            >How to Buy</a
+            >How It Works</a
           >
           <button
             type="button"
@@ -906,7 +913,7 @@
             d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007z"
           />
         </svg>
-        <span>Buy</span>
+        <span>How It Works</span>
       </a>
       <button
         type="button"
@@ -1025,7 +1032,7 @@
           <div class="hero-grid">
             <!-- Left Bento Card -->
             <div
-              class="surface-card p-6 sm:p-9 flex flex-col justify-between gap-6 relative overflow-hidden"
+              class="surface-card p-6 sm:p-10 lg:p-12 flex flex-col justify-between gap-7 relative overflow-hidden"
             >
               <!-- Subtle Corner Ambient Highlight -->
               <div
@@ -1050,23 +1057,23 @@
                 </span>
               </div>
 
-              <div id="hero-copy-block" class="space-y-4 hero-stagger-2">
+              <div id="hero-copy-block" class="space-y-5 hero-stagger-2">
                 <h1
                   id="hero-title"
-                  class="font-display text-[42px] sm:text-[50px] font-normal leading-[1.04] tracking-[-0.02em] text-[#1D1D1F] m-0"
+                  class="font-display text-[42px] sm:text-[50px] lg:text-[56px] font-normal leading-[1.04] tracking-[-0.02em] text-[#1D1D1F] m-0"
                 >
                   Rio's Silver
                   <span class="italic text-[#A68242]">Ring Collection</span>
                 </h1>
                 <p
                   id="hero-subtitle"
-                  class="text-[14px] text-[#515154] leading-[1.65] m-0 max-w-md"
+                  class="text-[14px] sm:text-[15px] text-[#515154] leading-[1.7] m-0 max-w-md"
                 >
                   Sterling silver rings curated by Rio, with direct ordering and
                   personal hand-off across Calamba and Metro Manila.
                 </p>
 
-                <div class="flex flex-wrap items-center gap-2.5 pt-2">
+                <div class="flex flex-wrap items-center gap-2.5 pt-3">
                   <a
                     href="#catalog"
                     class="btn-tactile h-10 px-6 rounded-full bg-[#1D1D1F] text-white text-[12.5px] font-medium inline-flex items-center justify-center gap-2 no-underline hover:bg-[#323236] shadow-sm"
@@ -1086,16 +1093,16 @@
                     id="hero-dossier-btn"
                     class="btn-tactile h-10 px-5 rounded-full bg-[#FAFAFC] text-[#1D1D1F] border border-black/10 text-[12.5px] font-medium inline-flex items-center justify-center hover:bg-white cursor-pointer"
                   >
-                    Specifications
+                    View Details
                   </button>
                 </div>
               </div>
 
               <!-- Synchronized 3-Column Spec Strip -->
               <div
-                class="grid grid-cols-3 gap-2.5 pt-4 border-t border-black/[0.07] hero-stagger-3"
+                class="grid grid-cols-3 gap-4 pt-6 border-t border-black/[0.07] hero-stagger-3"
               >
-                <div class="sub-surface sub-surface-interactive p-3">
+                <div class="sub-surface sub-surface-interactive p-5">
                   <span
                     class="block text-[10px] font-semibold uppercase tracking-[0.08em] text-[#86868B]"
                     >Alloy</span
@@ -1106,7 +1113,7 @@
                     >Sterling Silver 925</span
                   >
                 </div>
-                <div class="sub-surface sub-surface-interactive p-3">
+                <div class="sub-surface sub-surface-interactive p-5">
                   <span
                     class="block text-[10px] font-semibold uppercase tracking-[0.08em] text-[#86868B]"
                     >Gemstone</span
@@ -1117,7 +1124,7 @@
                     >Crystal Accent</span
                   >
                 </div>
-                <div class="sub-surface sub-surface-interactive p-3">
+                <div class="sub-surface sub-surface-interactive p-5">
                   <span
                     class="block text-[10px] font-semibold uppercase tracking-[0.08em] text-[#86868B]"
                     >Sizing / Fit</span
@@ -1201,29 +1208,28 @@
       <!-- 3. SHOPPING & RESERVATION OPTIONS                                   -->
       <!-- =================================================================== -->
       <section id="buy" class="site-section reveal-up">
-        <div class="site-container space-y-5">
-          <div class="surface-card p-6 sm:p-10 relative overflow-hidden">
+        <div class="site-container space-y-7">
+          <div class="surface-card p-6 sm:p-10 lg:p-12 relative overflow-hidden">
             <div
-              class="grid grid-cols-1 lg:grid-cols-[1fr_1.45fr] gap-6 items-center"
+              class="grid grid-cols-1 lg:grid-cols-[1fr_1.45fr] gap-8 items-center"
             >
-              <div class="space-y-3">
+              <div class="space-y-4">
                 <span
                   class="inline-block px-3 py-1 rounded-full bg-[#A68242]/12 text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[#8C6C34]"
                 >
                   How To Buy
                 </span>
                 <h2
-                  class="font-display text-[34px] sm:text-[42px] leading-[1.05] text-[#1D1D1F] m-0"
+                  class="font-display text-[34px] sm:text-[42px] lg:text-[48px] leading-[1.05] text-[#1D1D1F] m-0"
                 >
-                  Choose your ring, reserve it, and message Rio.
+                  Choose your ring, message Rio, and arrange hand-off.
                 </h2>
-                <p class="text-[13.5px] text-[#4E4B45] leading-[1.6] m-0">
-                  Select a style and ring size from the collection, then send
-                  your order details directly to Rio for availability, payment,
-                  and delivery.
+                <p class="text-[14px] sm:text-[15px] text-[#4E4B45] leading-[1.65] m-0">
+                  Select a style and ring size from the collection, then message
+                  Rio directly for availability, payment, and delivery.
                 </p>
               </div>
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div class="sub-surface sub-surface-interactive p-4 sm:p-5">
                   <div
                     class="w-7 h-7 rounded-full bg-[#1D1D1F] text-white text-[11px] font-semibold flex items-center justify-center"
@@ -1246,12 +1252,12 @@
                     02
                   </div>
                   <h3 class="font-display text-[22px] text-[#1D1D1F] m-0 mt-3">
-                    Reserve
+                    Inquire
                   </h3>
                   <p
                     class="text-[12.5px] text-[#4E4B45] leading-[1.55] mt-1.5 mb-0"
                   >
-                    Send the piece name and size through the inquiry form.
+                    Message Rio with the piece name and your ring size.
                   </p>
                 </div>
                 <div class="sub-surface sub-surface-interactive p-4 sm:p-5">
@@ -1261,12 +1267,12 @@
                     03
                   </div>
                   <h3 class="font-display text-[22px] text-[#1D1D1F] m-0 mt-3">
-                    Receive
+                    Arrange
                   </h3>
                   <p
                     class="text-[12.5px] text-[#4E4B45] leading-[1.55] mt-1.5 mb-0"
                   >
-                    Arrange payment and pickup or delivery with Rio.
+                    Confirm payment and schedule hand-off or delivery with Rio.
                   </p>
                 </div>
               </div>
@@ -1279,7 +1285,7 @@
                 onclick="openViewingModal('Calamba, Laguna')"
                 class="btn-tactile h-10 px-6 rounded-full bg-[#1D1D1F] text-white text-[12.5px] font-medium hover:bg-[#323236] shadow-sm cursor-pointer"
               >
-                Reserve with Rio
+                Message Rio
               </button>
               <button
                 type="button"
@@ -1414,7 +1420,7 @@
           <!-- Symmetrical 3x2 Full-Screen Grid -->
           <div
             id="catalog-grid"
-            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6"
           ></div>
         </div>
       </section>
@@ -1424,7 +1430,7 @@
       <!-- =================================================================== -->
       <section id="ring-sizing" class="site-section reveal-up justify-between">
         <div class="site-container my-auto">
-          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
             <!-- Left Bento Card: Interactive Ring Size Finder -->
             <div
               class="surface-card p-6 sm:p-8 flex flex-col justify-between gap-6"
@@ -1630,9 +1636,9 @@
 
       <!-- Testimonials -->
       <section id="testimonials" class="site-section reveal-up">
-        <div class="site-container py-16 lg:py-20">
-          <h2 class="font-display text-[34px] sm:text-[40px] text-center mb-12 text-[#1D1D1F]">Client Experiences</h2>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+        <div class="site-container py-16 lg:py-24">
+          <h2 class="font-display text-[34px] sm:text-[40px] text-center mb-14 text-[#1D1D1F]">Client Experiences</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-7 lg:gap-10">
             <div class="surface-card p-6 lg:p-8 flex flex-col gap-4 hover:shadow-lg transition-shadow duration-500">
               <p class="text-[14px] sm:text-[15px] text-[#515154] leading-relaxed italic">"Rio was so helpful and patient during my ring selection. The quality of the silver is stunning, and the personal hand-off in Makati made the whole process feel so special."</p>
               <div class="mt-auto pt-4 border-t border-black/5">
@@ -1663,9 +1669,9 @@
 
       <!-- FAQ Section -->
       <section id="faq" class="site-section reveal-up">
-        <div class="site-container py-16 lg:py-20 max-w-3xl">
-          <h2 class="font-display text-[34px] sm:text-[40px] text-center mb-12 text-[#1D1D1F]">Frequently Asked Questions</h2>
-          <div class="space-y-3" id="faq-accordion">
+        <div class="site-container py-16 lg:py-24 max-w-3xl">
+          <h2 class="font-display text-[34px] sm:text-[40px] text-center mb-14 text-[#1D1D1F]">Frequently Asked Questions</h2>
+          <div class="space-y-4" id="faq-accordion">
             <details class="group surface-card border border-black/5 overflow-hidden" style="background: linear-gradient(180deg, var(--bg-surface), var(--bg-subsurface));">
               <summary class="flex items-center justify-between p-5 lg:p-6 cursor-pointer list-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A68242] focus-visible:ring-offset-2">
                 <h3 class="font-semibold text-[15px] sm:text-[16px] text-[#1D1D1F] pr-4">How do I care for my silver jewelry?</h3>
@@ -1727,7 +1733,7 @@
 
       <!-- Footer (moved to bottom of page) -->
       <footer class="w-full border-t border-black/10 bg-[var(--bg-canvas)] backdrop-blur-xl">
-        <div class="site-container min-h-[120px] py-8 pb-28 md:pb-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div class="site-container min-h-[140px] py-10 pb-32 md:pb-12 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
           <div class="space-y-1.5">
             <span class="font-display text-[18px] sm:text-[20px] font-semibold tracking-[0.22em] text-[#1D1D1F]">RIO’S JEWELRY</span>
             <p class="text-[12px] sm:text-[13px] text-[#515154] m-0">Sterling silver rings • Personal seller in Calamba & Metro Manila</p>
@@ -2599,7 +2605,7 @@
                 onclick="openViewingModal('', '${piece.name} — ${appState.selectedRingSize[piece.id] || piece.ringSizes[0].us}')"
                 class="btn-tactile h-8.5 py-1.5 rounded-full bg-[#1D1D1F] hover:bg-[#323236] text-white text-[11.5px] font-medium shadow-xs cursor-pointer"
               >
-                Buy / Reserve
+                Message Rio
               </button>
             </div>
           </article>
