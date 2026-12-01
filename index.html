@@ -1585,36 +1585,7 @@
           </div>
         </div>
 
-        <!-- Integrated Minimal Footer inside the final full-screen section -->
-        <footer
-          class="w-full mt-8 border-t border-black/[0.08] bg-white/45 backdrop-blur-xl"
-        >
-          <div
-            class="site-container min-h-[112px] py-6 pb-24 md:pb-6 flex flex-col md:flex-row md:items-center md:justify-between gap-5"
-          >
-            <div class="space-y-1">
-              <span
-                class="font-display text-[17px] font-semibold tracking-[0.22em] text-[#1D1D1F]"
-                >RIO'S JEWELRY</span
-              >
-              <p class="text-[11.5px] text-[#86868B] m-0">
-                Sterling silver rings • Personal seller in Calamba &amp; Metro Manila
-              </p>
-            </div>
-
-            <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5">
-              <nav class="flex items-center gap-4 text-[11.5px] font-medium" aria-label="Footer">
-                <a href="#catalog" class="text-[#515154] no-underline hover:text-[#1D1D1F]">Collection</a>
-                <a href="#ring-sizing" class="text-[#515154] no-underline hover:text-[#1D1D1F]">Size Guide</a>
-                <button type="button" onclick="openViewingModal()" class="text-[#515154] hover:text-[#1D1D1F] cursor-pointer">Contact Rio</button>
-              </nav>
-              <span class="text-[10.5px] text-[#86868B] sm:border-l sm:border-black/10 sm:pl-5">
-                &copy; 2026 Rio's Jewelry
-              </span>
-            </div>
-          </div>
-        </footer>
-      </section>
+        </section>
 
       <!-- Testimonials -->
       <section id="testimonials" class="site-section reveal-up">
@@ -1666,6 +1637,27 @@
           </div>
         </div>
       </section>
+
+      <!-- Footer (moved to bottom of page) -->
+      <footer class="w-full border-t border-black/[0.08] bg-white/45 backdrop-blur-xl">
+        <div class="site-container min-h-[112px] py-6 pb-24 md:pb-6 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+          <div class="space-y-1">
+            <span class="font-display text-[17px] font-semibold tracking-[0.22em] text-[#1D1D1F]">RIO'S JEWELRY</span>
+            <p class="text-[11.5px] text-[#86868B] m-0">Sterling silver rings • Personal seller in Calamba & Metro Manila</p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5">
+            <nav class="flex items-center gap-4 text-[11.5px] font-medium" aria-label="Footer">
+              <a href="#catalog" class="text-[#515154] no-underline hover:text-[#1D1D1F]">Collection</a>
+              <a href="#ring-sizing" class="text-[#515154] no-underline hover:text-[#1D1D1F]">Size Guide</a>
+              <a href="#testimonials" class="text-[#515154] no-underline hover:text-[#1D1D1F]">Testimonials</a>
+              <a href="#faq" class="text-[#515154] no-underline hover:text-[#1D1D1F]">FAQ</a>
+              <button type="button" onclick="openViewingModal()" class="text-[#515154] hover:text-[#1D1D1F] cursor-pointer">Contact Rio</button>
+            </nav>
+            <span class="text-[10.5px] text-[#86868B] sm:border-l sm:border-black/10 sm:pl-5">&copy; 2026 Rio's Jewelry</span>
+          </div>
+        </div>
+      </footer>
     </main>
 
     <!-- =================================================================== -->
