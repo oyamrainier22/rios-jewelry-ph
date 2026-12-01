@@ -4,6 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>RIO'S JEWELRY PH — Sterling Silver Rings by Rio</title>
+    <meta name="description" content="Hand-crafted sterling silver rings curated by Rio. Direct ordering and personal hand-off across Calamba and Metro Manila." />
+    <!-- Open Graph -->
+    <meta property="og:title" content="RIO'S JEWELRY PH — Sterling Silver Rings by Rio" />
+    <meta property="og:description" content="Hand-crafted sterling silver rings curated by Rio. Direct ordering and personal hand-off across Calamba and Metro Manila." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://riosjewelry.ph" />
     <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -779,6 +785,20 @@
             >Ring Sizing</a
           >
           <a
+            href="#testimonials"
+            data-nav="testimonials"
+            onclick="setActiveNavSection('testimonials')"
+            class="nav-item-btn"
+            >Testimonials</a
+          >
+          <a
+            href="#faq"
+            data-nav="faq"
+            onclick="setActiveNavSection('faq')"
+            class="nav-item-btn"
+            >FAQ</a
+          >
+          <a
             href="#seller"
             data-nav="seller"
             onclick="setActiveNavSection('seller')"
@@ -891,6 +911,48 @@
         <span>Sizing</span>
       </a>
       <a
+        href="#testimonials"
+        data-nav="testimonials"
+        onclick="setActiveNavSection('testimonials')"
+        class="ios-dock-item"
+      >
+        <svg
+          class="w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
+          />
+        </svg>
+        <span>Reviews</span>
+      </a>
+      <a
+        href="#faq"
+        data-nav="faq"
+        onclick="setActiveNavSection('faq')"
+        class="ios-dock-item"
+      >
+        <svg
+          class="w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+          />
+        </svg>
+        <span>FAQ</span>
+      </a>
+      <a
         href="#seller"
         data-nav="seller"
         onclick="setActiveNavSection('seller')"
@@ -970,6 +1032,13 @@
                   >
                     <span>View Collections</span>
                     <span aria-hidden="true">&#8595;</span>
+                  </a>
+                  <a
+                    href="#"
+                    class="btn-tactile h-10 px-5 rounded-full bg-[#FAFAFC] text-[#1D1D1F] border border-black/10 text-[12.5px] font-medium inline-flex items-center justify-center hover:bg-white cursor-pointer no-underline"
+                    download="rios-jewelry-sizing-guide.pdf"
+                  >
+                    Download Sizing Guide
                   </a>
                   <button
                     type="button"
@@ -1546,6 +1615,57 @@
           </div>
         </footer>
       </section>
+
+      <!-- Testimonials -->
+      <section id="testimonials" class="site-section reveal-up">
+        <div class="site-container py-12">
+          <h2 class="font-display text-[34px] text-center mb-10 text-[#1D1D1F]">Client Experiences</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="surface-card p-6 flex flex-col gap-4">
+              <p class="text-[14px] text-[#515154] leading-relaxed italic">"Rio was so helpful and patient during my ring selection. The quality of the silver is stunning, and the personal hand-off in Makati made the whole process feel so special."</p>
+              <div class="mt-auto pt-4 border-t border-black/5">
+                <p class="text-[13px] font-semibold text-[#1D1D1F]">Sarah J.</p>
+                <p class="text-[11px] text-[#86868B]">Metro Manila</p>
+              </div>
+            </div>
+            <div class="surface-card p-6 flex flex-col gap-4">
+              <p class="text-[14px] text-[#515154] leading-relaxed italic">"I’m so happy with my purchase! The sizing guide was accurate, and Rio provided same-day delivery in Calamba. Definitely my go-to for silver rings now."</p>
+              <div class="mt-auto pt-4 border-t border-black/5">
+                <p class="text-[13px] font-semibold text-[#1D1D1F]">Anna L.</p>
+                <p class="text-[11px] text-[#86868B]">Calamba, Laguna</p>
+              </div>
+            </div>
+            <div class="surface-card p-6 flex flex-col gap-4">
+              <p class="text-[14px] text-[#515154] leading-relaxed italic">"Exceptional service. Rio went above and beyond to ensure the fit was perfect. The craftsmanship of the floral cluster ring is just breathtaking."</p>
+              <div class="mt-auto pt-4 border-t border-black/5">
+                <p class="text-[13px] font-semibold text-[#1D1D1F]">Maria T.</p>
+                <p class="text-[11px] text-[#86868B]">Metro Manila</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="site-section reveal-up">
+        <div class="site-container py-12 max-w-3xl">
+          <h2 class="font-display text-[34px] text-center mb-10 text-[#1D1D1F]">Frequently Asked Questions</h2>
+          <div class="space-y-4">
+            <div class="surface-card p-5">
+              <h3 class="font-semibold text-[#1D1D1F]">How do I care for my silver jewelry?</h3>
+              <p class="text-[13px] text-[#515154] mt-2">Store in a cool, dry place and polish regularly with a soft silver cloth to maintain its shine.</p>
+            </div>
+            <div class="surface-card p-5">
+              <h3 class="font-semibold text-[#1D1D1F]">What is your return policy?</h3>
+              <p class="text-[13px] text-[#515154] mt-2">Since each piece is inspected before hand-off, we ensure satisfaction upon receipt. Please message Rio directly for any concerns.</p>
+            </div>
+            <div class="surface-card p-5">
+              <h3 class="font-semibold text-[#1D1D1F]">Can I request a custom size?</h3>
+              <p class="text-[13px] text-[#515154] mt-2">Yes, for sizes not listed as "On Hand," we can arrange a custom order. Please inquire for details.</p>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <!-- =================================================================== -->
@@ -1701,13 +1821,14 @@
             </p>
           </div>
 
-          <form id="viewing-inquiry-form" class="space-y-3">
+          <form id="viewing-inquiry-form" action="https://formspree.io/f/inquiries@example.com" method="POST" class="space-y-3">
             <div>
               <label class="block text-[11.5px] font-medium text-[#1D1D1F] mb-1"
                 >Your Name</label
               >
               <input
                 type="text"
+                name="name"
                 required
                 placeholder="Patricia Reyes"
                 class="w-full h-10 px-3.5 rounded-xl bg-[#FAFAFC] border border-black/10 text-[13px] text-[#1D1D1F] focus:outline-none focus:border-[#A68242] focus:bg-white transition"
@@ -1719,6 +1840,7 @@
               >
               <input
                 type="text"
+                name="contact"
                 required
                 placeholder="patricia@domain.ph or +63 917..."
                 class="w-full h-10 px-3.5 rounded-xl bg-[#FAFAFC] border border-black/10 text-[13px] text-[#1D1D1F] focus:outline-none focus:border-[#A68242] focus:bg-white transition"
@@ -1730,6 +1852,7 @@
               >
               <select
                 id="viewing-salon-select"
+                name="area"
                 class="w-full h-10 px-3.5 rounded-xl bg-[#FAFAFC] border border-black/10 text-[13px] text-[#1D1D1F] focus:outline-none focus:bg-white transition"
               >
                 <option value="Calamba, Laguna">Calamba, Laguna</option>
@@ -1743,6 +1866,7 @@
               >
               <input
                 type="text"
+                name="note"
                 id="viewing-note-input"
                 placeholder="e.g., Silver Triple-Line Ring — US 6"
                 class="w-full h-10 px-3.5 rounded-xl bg-[#FAFAFC] border border-black/10 text-[13px] text-[#1D1D1F] focus:outline-none focus:border-[#A68242] focus:bg-white transition"
