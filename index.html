@@ -361,8 +361,34 @@
 
       @media (min-width: 1024px) {
         .site-section {
-          padding-top: 20px;
-          padding-bottom: 20px;
+          padding-top: 32px;
+          padding-bottom: 32px;
+        }
+      }
+
+      /* Section divider for visual separation */
+      .section-divider {
+        height: 1px;
+        background: linear-gradient(90deg, transparent, var(--border-hairline), transparent);
+        margin: 0 auto;
+        max-width: 80%;
+      }
+
+      /* Smooth scroll adjustments for anchor links */
+      html {
+        scroll-behavior: smooth;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
         }
       }
 
@@ -662,6 +688,21 @@
         animation: modalReveal 320ms var(--ease-out-expo) forwards;
       }
 
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(6px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .animate-fade-in {
+        animation: fadeIn 300ms var(--ease-out-expo) forwards;
+      }
+
       @media (prefers-reduced-motion: reduce) {
         *,
         *::before,
@@ -675,7 +716,8 @@
         .hero-stagger-2,
         .hero-stagger-3,
         .hero-stagger-4,
-        .catalog-card-anim {
+        .catalog-card-anim,
+        .animate-fade-in {
           opacity: 1 !important;
           transform: none !important;
         }
@@ -1589,25 +1631,25 @@
 
       <!-- Testimonials -->
       <section id="testimonials" class="site-section reveal-up">
-        <div class="site-container py-12">
-          <h2 class="font-display text-[34px] text-center mb-10 text-[#1D1D1F]">Client Experiences</h2>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div class="surface-card p-6 flex flex-col gap-4">
-              <p class="text-[14px] text-[#515154] leading-relaxed italic">"Rio was so helpful and patient during my ring selection. The quality of the silver is stunning, and the personal hand-off in Makati made the whole process feel so special."</p>
+        <div class="site-container py-16 lg:py-20">
+          <h2 class="font-display text-[34px] sm:text-[40px] text-center mb-12 text-[#1D1D1F]">Client Experiences</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+            <div class="surface-card p-6 lg:p-8 flex flex-col gap-4 hover:shadow-lg transition-shadow duration-500">
+              <p class="text-[14px] sm:text-[15px] text-[#515154] leading-relaxed italic">"Rio was so helpful and patient during my ring selection. The quality of the silver is stunning, and the personal hand-off in Makati made the whole process feel so special."</p>
               <div class="mt-auto pt-4 border-t border-black/5">
                 <p class="text-[13px] font-semibold text-[#1D1D1F]">Sarah J.</p>
                 <p class="text-[11px] text-[#86868B]">Metro Manila</p>
               </div>
             </div>
-            <div class="surface-card p-6 flex flex-col gap-4">
-              <p class="text-[14px] text-[#515154] leading-relaxed italic">"I’m so happy with my purchase! The sizing guide was accurate, and Rio provided same-day delivery in Calamba. Definitely my go-to for silver rings now."</p>
+            <div class="surface-card p-6 lg:p-8 flex flex-col gap-4 hover:shadow-lg transition-shadow duration-500">
+              <p class="text-[14px] sm:text-[15px] text-[#515154] leading-relaxed italic">"I’m so happy with my purchase! The sizing guide was accurate, and Rio provided same-day delivery in Calamba. Definitely my go-to for silver rings now."</p>
               <div class="mt-auto pt-4 border-t border-black/5">
                 <p class="text-[13px] font-semibold text-[#1D1D1F]">Anna L.</p>
                 <p class="text-[11px] text-[#86868B]">Calamba, Laguna</p>
               </div>
             </div>
-            <div class="surface-card p-6 flex flex-col gap-4">
-              <p class="text-[14px] text-[#515154] leading-relaxed italic">"Exceptional service. Rio went above and beyond to ensure the fit was perfect. The craftsmanship of the floral cluster ring is just breathtaking."</p>
+            <div class="surface-card p-6 lg:p-8 flex flex-col gap-4 hover:shadow-lg transition-shadow duration-500">
+              <p class="text-[14px] sm:text-[15px] text-[#515154] leading-relaxed italic">"Exceptional service. Rio went above and beyond to ensure the fit was perfect. The craftsmanship of the floral cluster ring is just breathtaking."</p>
               <div class="mt-auto pt-4 border-t border-black/5">
                 <p class="text-[13px] font-semibold text-[#1D1D1F]">Maria T.</p>
                 <p class="text-[11px] text-[#86868B]">Metro Manila</p>
@@ -1617,44 +1659,90 @@
         </div>
       </section>
 
+      <!-- Section Divider -->
+      <div class="section-divider" aria-hidden="true"></div>
+
       <!-- FAQ Section -->
       <section id="faq" class="site-section reveal-up">
-        <div class="site-container py-12 max-w-3xl">
-          <h2 class="font-display text-[34px] text-center mb-10 text-[#1D1D1F]">Frequently Asked Questions</h2>
-          <div class="space-y-4">
-            <div class="surface-card p-5">
-              <h3 class="font-semibold text-[#1D1D1F]">How do I care for my silver jewelry?</h3>
-              <p class="text-[13px] text-[#515154] mt-2">Store in a cool, dry place and polish regularly with a soft silver cloth to maintain its shine.</p>
-            </div>
-            <div class="surface-card p-5">
-              <h3 class="font-semibold text-[#1D1D1F]">What is your return policy?</h3>
-              <p class="text-[13px] text-[#515154] mt-2">Since each piece is inspected before hand-off, we ensure satisfaction upon receipt. Please message Rio directly for any concerns.</p>
-            </div>
-            <div class="surface-card p-5">
-              <h3 class="font-semibold text-[#1D1D1F]">Can I request a custom size?</h3>
-              <p class="text-[13px] text-[#515154] mt-2">Yes, for sizes not listed as "On Hand," we can arrange a custom order. Please inquire for details.</p>
-            </div>
+        <div class="site-container py-16 lg:py-20 max-w-3xl">
+          <h2 class="font-display text-[34px] sm:text-[40px] text-center mb-12 text-[#1D1D1F]">Frequently Asked Questions</h2>
+          <div class="space-y-3" id="faq-accordion">
+            <details class="group surface-card border border-black/5 overflow-hidden" style="background: linear-gradient(180deg, var(--bg-surface), var(--bg-subsurface));">
+              <summary class="flex items-center justify-between p-5 lg:p-6 cursor-pointer list-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A68242] focus-visible:ring-offset-2">
+                <h3 class="font-semibold text-[15px] sm:text-[16px] text-[#1D1D1F] pr-4">How do I care for my silver jewelry?</h3>
+                <svg class="w-5 h-5 text-[#515154] flex-shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </summary>
+              <div class="px-5 lg:px-6 pb-5 lg:pb-6 text-[13px] sm:text-[14px] text-[#515154] leading-relaxed animate-fade-in">
+                Store in a cool, dry place away from direct sunlight. Polish regularly with a soft silver polishing cloth to maintain its shine. Avoid contact with chemicals, perfumes, and chlorinated water. When not wearing, store in an airtight bag or jewelry box with anti-tarnish strips.
+              </div>
+            </details>
+            <details class="group surface-card border border-black/5 overflow-hidden" style="background: linear-gradient(180deg, var(--bg-surface), var(--bg-subsurface));">
+              <summary class="flex items-center justify-between p-5 lg:p-6 cursor-pointer list-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A68242] focus-visible:ring-offset-2">
+                <h3 class="font-semibold text-[15px] sm:text-[16px] text-[#1D1D1F] pr-4">What is your return policy?</h3>
+                <svg class="w-5 h-5 text-[#515154] flex-shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </summary>
+              <div class="px-5 lg:px-6 pb-5 lg:pb-6 text-[13px] sm:text-[14px] text-[#515154] leading-relaxed animate-fade-in">
+                Since each piece is personally inspected by Rio before hand-off, we ensure satisfaction upon receipt. If there’s an issue with your order, please message Rio directly within 48 hours of receiving your piece. Custom-sized and engraved items are non-returnable unless defective.
+              </div>
+            </details>
+            <details class="group surface-card border border-black/5 overflow-hidden" style="background: linear-gradient(180deg, var(--bg-surface), var(--bg-subsurface));">
+              <summary class="flex items-center justify-between p-5 lg:p-6 cursor-pointer list-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A68242] focus-visible:ring-offset-2">
+                <h3 class="font-semibold text-[15px] sm:text-[16px] text-[#1D1D1F] pr-4">Can I request a custom size?</h3>
+                <svg class="w-5 h-5 text-[#515154] flex-shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </summary>
+              <div class="px-5 lg:px-6 pb-5 lg:pb-6 text-[13px] sm:text-[14px] text-[#515154] leading-relaxed animate-fade-in">
+                Yes, for sizes not listed as "On Hand," we can arrange a custom order. Custom sizing typically takes 7–14 business days. Please inquire through the contact form with your desired piece and size, and Rio will provide a timeline and quote.
+              </div>
+            </details>
+            <details class="group surface-card border border-black/5 overflow-hidden" style="background: linear-gradient(180deg, var(--bg-surface), var(--bg-subsurface));">
+              <summary class="flex items-center justify-between p-5 lg:p-6 cursor-pointer list-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A68242] focus-visible:ring-offset-2">
+                <h3 class="font-semibold text-[15px] sm:text-[16px] text-[#1D1D1F] pr-4">Do you offer engraving or personalization?</h3>
+                <svg class="w-5 h-5 text-[#515154] flex-shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </summary>
+              <div class="px-5 lg:px-6 pb-5 lg:pb-6 text-[13px] sm:text-[14px] text-[#515154] leading-relaxed animate-fade-in">
+                Currently, we do not offer engraving services. Each piece is hand-crafted with its own unique character. For special requests, please contact Rio directly to discuss possibilities.
+              </div>
+            </details>
+            <details class="group surface-card border border-black/5 overflow-hidden" style="background: linear-gradient(180deg, var(--bg-surface), var(--bg-subsurface));">
+              <summary class="flex items-center justify-between p-5 lg:p-6 cursor-pointer list-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A68242] focus-visible:ring-offset-2">
+                <h3 class="font-semibold text-[15px] sm:text-[16px] text-[#1D1D1F] pr-4">What payment methods do you accept?</h3>
+                <svg class="w-5 h-5 text-[#515154] flex-shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </summary>
+              <div class="px-5 lg:px-6 pb-5 lg:pb-6 text-[13px] sm:text-[14px] text-[#515154] leading-relaxed animate-fade-in">
+                We accept bank transfer (BPI, BDO, GCash, Maya), cash on hand-off for Metro Manila and Calamba meetups, and COD for provincial deliveries (with a small deposit). Full details provided upon inquiry.
+              </div>
+            </details>
           </div>
         </div>
       </section>
 
       <!-- Footer (moved to bottom of page) -->
-      <footer class="w-full border-t border-black/[0.08] bg-white/45 backdrop-blur-xl">
-        <div class="site-container min-h-[112px] py-6 pb-24 md:pb-6 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
-          <div class="space-y-1">
-            <span class="font-display text-[17px] font-semibold tracking-[0.22em] text-[#1D1D1F]">RIO'S JEWELRY</span>
-            <p class="text-[11.5px] text-[#86868B] m-0">Sterling silver rings • Personal seller in Calamba & Metro Manila</p>
+      <footer class="w-full border-t border-black/10 bg-[var(--bg-canvas)] backdrop-blur-xl">
+        <div class="site-container min-h-[120px] py-8 pb-28 md:pb-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div class="space-y-1.5">
+            <span class="font-display text-[18px] sm:text-[20px] font-semibold tracking-[0.22em] text-[#1D1D1F]">RIO’S JEWELRY</span>
+            <p class="text-[12px] sm:text-[13px] text-[#515154] m-0">Sterling silver rings • Personal seller in Calamba & Metro Manila</p>
           </div>
 
-          <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5">
-            <nav class="flex items-center gap-4 text-[11.5px] font-medium" aria-label="Footer">
-              <a href="#catalog" class="text-[#515154] no-underline hover:text-[#1D1D1F]">Collection</a>
-              <a href="#ring-sizing" class="text-[#515154] no-underline hover:text-[#1D1D1F]">Size Guide</a>
-              <a href="#testimonials" class="text-[#515154] no-underline hover:text-[#1D1D1F]">Testimonials</a>
-              <a href="#faq" class="text-[#515154] no-underline hover:text-[#1D1D1F]">FAQ</a>
-              <button type="button" onclick="openViewingModal()" class="text-[#515154] hover:text-[#1D1D1F] cursor-pointer">Contact Rio</button>
+          <div class="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
+            <nav class="flex flex-wrap items-center justify-center gap-3 sm:gap-5 text-[12px] sm:text-[13px] font-medium" aria-label="Footer">
+              <a href="#catalog" class="text-[#515154] no-underline hover:text-[#1D1D1F] transition-colors">Collection</a>
+              <a href="#ring-sizing" class="text-[#515154] no-underline hover:text-[#1D1D1F] transition-colors">Size Guide</a>
+              <a href="#testimonials" class="text-[#515154] no-underline hover:text-[#1D1D1F] transition-colors">Testimonials</a>
+              <a href="#faq" class="text-[#515154] no-underline hover:text-[#1D1D1F] transition-colors">FAQ</a>
+              <button type="button" onclick="openViewingModal()" class="text-[#515154] hover:text-[#1D1D1F] cursor-pointer transition-colors">Contact Rio</button>
             </nav>
-            <span class="text-[10.5px] text-[#86868B] sm:border-l sm:border-black/10 sm:pl-5">&copy; 2026 Rio's Jewelry</span>
+            <span class="text-[11px] sm:text-[12px] text-[#86868B] sm:border-l sm:border-black/10 sm:pl-5 text-center sm:text-left">&copy; 2026 Rio’s Jewelry</span>
           </div>
         </div>
       </footer>
